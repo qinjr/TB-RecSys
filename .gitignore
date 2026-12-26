@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+jobs/
+runs/
+*.bin
+.env
+.DS_Store
+COLAB_SPEC.md

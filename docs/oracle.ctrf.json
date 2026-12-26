@@ -1,0 +1,61 @@
+{
+  "results": {
+    "tool": {
+      "name": "rewardkit"
+    },
+    "tests": [
+      {
+        "name": "index_format",
+        "status": "passed",
+        "duration": 0,
+        "message": "Valid 1 MiB index"
+      },
+      {
+        "name": "market-0-exclusive",
+        "status": "passed",
+        "duration": 0,
+        "message": "26757/31319 survived the first cut, 24544/31319 retained, recall 0.78367764, minimum 0.75"
+      },
+      {
+        "name": "market-0-worldwide",
+        "status": "passed",
+        "duration": 0,
+        "message": "7948/9641 survived the first cut, 7545/9641 retained, recall 0.78259517, minimum 0.75"
+      },
+      {
+        "name": "market-1-exclusive",
+        "status": "passed",
+        "duration": 0,
+        "message": "24203/28213 survived the first cut, 21945/28213 retained, recall 0.77783291, minimum 0.75"
+      },
+      {
+        "name": "market-1-worldwide",
+        "status": "passed",
+        "duration": 0,
+        "message": "10614/12747 survived the first cut, 10000/12747 retained, recall 0.78449831, minimum 0.75"
+      },
+      {
+        "name": "market-2-exclusive",
+        "status": "passed",
+        "duration": 0,
+        "message": "21316/24675 survived the first cut, 19332/24675 retained, recall 0.78346505, minimum 0.75"
+      },
+      {
+        "name": "market-2-worldwide",
+        "status": "passed",
+        "duration": 0,
+        "message": "13399/16285 survived the first cut, 12547/16285 retained, recall 0.77046362, minimum 0.75"
+      }
+    ],
+    "summary": {
+      "tests": 7,
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1798294096748,
+      "stop": 1798294151054
+    }
+  }
+}
