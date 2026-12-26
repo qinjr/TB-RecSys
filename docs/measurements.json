@@ -6,33 +6,48 @@
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 118,
-        "hits": 26
+        "targets": 6713,
+        "coarse": 95,
+        "hits": 20
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 18,
+        "hits": 3
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 29,
+        "targets": 1736,
+        "coarse": 18,
         "hits": 4
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 129,
-        "hits": 26
+        "targets": 5889,
+        "coarse": 84,
+        "hits": 20
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 38,
+        "hits": 9
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 43,
-        "hits": 14
+        "targets": 2259,
+        "coarse": 23,
+        "hits": 8
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 150,
-        "hits": 37
+        "targets": 5223,
+        "coarse": 119,
+        "hits": 29
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 34,
+        "hits": 12
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 80,
+        "targets": 2888,
+        "coarse": 62,
         "hits": 12
       }
     }
@@ -44,34 +59,49 @@
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 482,
-        "hits": 103
+        "targets": 27141,
+        "coarse": 377,
+        "hits": 78
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 83,
+        "hits": 11
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 111,
-        "hits": 29
+        "targets": 6925,
+        "coarse": 61,
+        "hits": 26
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 513,
-        "hits": 86
+        "targets": 23724,
+        "coarse": 388,
+        "hits": 68
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 147,
+        "hits": 16
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 183,
-        "hits": 35
+        "targets": 9004,
+        "coarse": 109,
+        "hits": 25
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 618,
-        "hits": 145
+        "targets": 20630,
+        "coarse": 501,
+        "hits": 132
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 180,
+        "hits": 37
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 392,
-        "hits": 60
+        "targets": 11574,
+        "coarse": 252,
+        "hits": 31
       }
     }
   },
@@ -82,34 +112,49 @@
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 1682,
-        "hits": 1078
+        "targets": 6713,
+        "coarse": 1431,
+        "hits": 924
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 375,
+        "hits": 236
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 535,
-        "hits": 325
+        "targets": 1736,
+        "coarse": 376,
+        "hits": 220
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 1163,
-        "hits": 752
+        "targets": 5889,
+        "coarse": 923,
+        "hits": 601
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 357,
+        "hits": 218
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 560,
-        "hits": 351
+        "targets": 2259,
+        "coarse": 398,
+        "hits": 268
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 1886,
-        "hits": 1189
+        "targets": 5223,
+        "coarse": 1541,
+        "hits": 968
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 638,
+        "hits": 399
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 1162,
-        "hits": 709
+        "targets": 2888,
+        "coarse": 818,
+        "hits": 499
       }
     }
   },
@@ -120,34 +165,49 @@
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 6978,
-        "hits": 4438
+        "targets": 27141,
+        "coarse": 5918,
+        "hits": 3823
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 1470,
+        "hits": 861
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 2157,
-        "hits": 1366
+        "targets": 6925,
+        "coarse": 1524,
+        "hits": 946
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 4722,
-        "hits": 3008
+        "targets": 23724,
+        "coarse": 3836,
+        "hits": 2408
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 1289,
+        "hits": 785
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 2220,
-        "hits": 1340
+        "targets": 9004,
+        "coarse": 1560,
+        "hits": 959
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 7502,
-        "hits": 4702
+        "targets": 20630,
+        "coarse": 6062,
+        "hits": 3786
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 2588,
+        "hits": 1558
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 4771,
-        "hits": 2904
+        "targets": 11574,
+        "coarse": 3255,
+        "hits": 1983
       }
     }
   },
@@ -158,34 +218,49 @@
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6101,
-        "hits": 5160
+        "targets": 6713,
+        "coarse": 5225,
+        "hits": 4390
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1410,
+        "hits": 1198
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 1906,
-        "hits": 1612
+        "targets": 1736,
+        "coarse": 1370,
+        "hits": 1154
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 2102,
-        "hits": 1651
+        "targets": 5889,
+        "coarse": 1766,
+        "hits": 1386
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 607,
+        "hits": 483
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 976,
-        "hits": 758
+        "targets": 2259,
+        "coarse": 686,
+        "hits": 533
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 937,
-        "hits": 652
+        "targets": 5223,
+        "coarse": 809,
+        "hits": 551
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 329,
+        "hits": 217
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 680,
-        "hits": 456
+        "targets": 2888,
+        "coarse": 479,
+        "hits": 324
       }
     }
   },
@@ -196,34 +271,49 @@
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 24609,
-        "hits": 20900
+        "targets": 27141,
+        "coarse": 21266,
+        "hits": 18003
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5354,
+        "hits": 4574
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 7559,
-        "hits": 6391
+        "targets": 6925,
+        "coarse": 5459,
+        "hits": 4630
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 8754,
-        "hits": 6864
+        "targets": 23724,
+        "coarse": 7103,
+        "hits": 5536
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 2412,
+        "hits": 1888
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 3976,
-        "hits": 3101
+        "targets": 9004,
+        "coarse": 2767,
+        "hits": 2150
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 3862,
-        "hits": 2656
+        "targets": 20630,
+        "coarse": 3142,
+        "hits": 2179
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 1407,
+        "hits": 954
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 2591,
-        "hits": 1764
+        "targets": 11574,
+        "coarse": 1729,
+        "hits": 1180
       }
     }
   },
@@ -234,34 +324,49 @@
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 3523,
-        "hits": 2681
+        "targets": 6713,
+        "coarse": 2952,
+        "hits": 2242
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 847,
+        "hits": 635
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 1138,
-        "hits": 891
+        "targets": 1736,
+        "coarse": 801,
+        "hits": 622
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 3508,
-        "hits": 2628
+        "targets": 5889,
+        "coarse": 2904,
+        "hits": 2175
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1005,
+        "hits": 751
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 1627,
-        "hits": 1246
+        "targets": 2259,
+        "coarse": 1128,
+        "hits": 880
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 3217,
-        "hits": 2455
+        "targets": 5223,
+        "coarse": 2740,
+        "hits": 2117
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1074,
+        "hits": 810
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 2121,
-        "hits": 1611
+        "targets": 2888,
+        "coarse": 1492,
+        "hits": 1138
       }
     }
   },
@@ -272,1098 +377,2275 @@
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 14418,
-        "hits": 11051
+        "targets": 27141,
+        "coarse": 12278,
+        "hits": 9437
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 3271,
+        "hits": 2505
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 4404,
-        "hits": 3454
+        "targets": 6925,
+        "coarse": 3094,
+        "hits": 2422
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 13954,
-        "hits": 10664
+        "targets": 23724,
+        "coarse": 11468,
+        "hits": 8756
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 3996,
+        "hits": 3074
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 6220,
-        "hits": 4714
+        "targets": 9004,
+        "coarse": 4302,
+        "hits": 3229
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 13092,
-        "hits": 10030
+        "targets": 20630,
+        "coarse": 10781,
+        "hits": 8187
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 4508,
+        "hits": 3465
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 8653,
-        "hits": 6616
+        "targets": 11574,
+        "coarse": 6080,
+        "hits": 4626
       }
     }
   },
   {
     "replay": "public",
     "candidate": "licensed-residual-pq",
-    "sha256": "fba721d4384d162d0978c9fdfc2297aa312fbad9fe166ee143a3ee477a00c9d1",
+    "sha256": "d9f13e4082346814c03ef527855caccbf30d40a737103090b9d25ebae70f3681",
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6571,
-        "hits": 6144
+        "targets": 6713,
+        "coarse": 5605,
+        "hits": 5205
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1000,
+        "hits": 762
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 1045,
-        "hits": 744
+        "targets": 1736,
+        "coarse": 786,
+        "hits": 536
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 6096,
-        "hits": 5611
+        "targets": 5889,
+        "coarse": 5090,
+        "hits": 4770
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1211,
+        "hits": 947
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 1526,
-        "hits": 1066
+        "targets": 2259,
+        "coarse": 1060,
+        "hits": 813
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 5579,
-        "hits": 5255
+        "targets": 5223,
+        "coarse": 4643,
+        "hits": 4378
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1381,
+        "hits": 1088
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 2116,
-        "hits": 1510
+        "targets": 2888,
+        "coarse": 1518,
+        "hits": 1117
       }
     }
   },
   {
     "replay": "holdout",
     "candidate": "licensed-residual-pq",
-    "sha256": "fba721d4384d162d0978c9fdfc2297aa312fbad9fe166ee143a3ee477a00c9d1",
+    "sha256": "d9f13e4082346814c03ef527855caccbf30d40a737103090b9d25ebae70f3681",
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 26447,
-        "hits": 24620
+        "targets": 27141,
+        "coarse": 22762,
+        "hits": 21168
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 3916,
+        "hits": 2999
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 4248,
-        "hits": 3006
+        "targets": 6925,
+        "coarse": 3132,
+        "hits": 2222
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 24492,
-        "hits": 22747
+        "targets": 23724,
+        "coarse": 20415,
+        "hits": 18989
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 4769,
+        "hits": 3662
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 5951,
-        "hits": 4238
+        "targets": 9004,
+        "coarse": 4356,
+        "hits": 3135
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 22072,
-        "hits": 20748
+        "targets": 20630,
+        "coarse": 18303,
+        "hits": 17195
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 5587,
+        "hits": 4443
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 8309,
-        "hits": 5983
+        "targets": 11574,
+        "coarse": 6102,
+        "hits": 4514
       }
     }
   },
   {
     "replay": "public",
-    "candidate": "reference",
-    "sha256": "45617a04194853751527bd547fb8e7a15f315931b0925d91fb5da20d326091e5",
-    "reward": 1,
-    "counts": {
-      "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6670,
-        "hits": 6078
-      },
-      "0-worldwide": {
-        "targets": 2423,
-        "coarse": 1988,
-        "hits": 1886
-      },
-      "1-exclusive": {
-        "targets": 6998,
-        "coarse": 6048,
-        "hits": 5500
-      },
-      "1-worldwide": {
-        "targets": 3242,
-        "coarse": 2713,
-        "hits": 2529
-      },
-      "2-exclusive": {
-        "targets": 6169,
-        "coarse": 5403,
-        "hits": 4905
-      },
-      "2-worldwide": {
-        "targets": 4071,
-        "coarse": 3373,
-        "hits": 3176
-      }
-    }
-  },
-  {
-    "replay": "holdout",
-    "candidate": "reference",
-    "sha256": "45617a04194853751527bd547fb8e7a15f315931b0925d91fb5da20d326091e5",
-    "reward": 1,
-    "counts": {
-      "0-exclusive": {
-        "targets": 31319,
-        "coarse": 26757,
-        "hits": 24544
-      },
-      "0-worldwide": {
-        "targets": 9641,
-        "coarse": 7948,
-        "hits": 7545
-      },
-      "1-exclusive": {
-        "targets": 28213,
-        "coarse": 24203,
-        "hits": 21945
-      },
-      "1-worldwide": {
-        "targets": 12747,
-        "coarse": 10614,
-        "hits": 10000
-      },
-      "2-exclusive": {
-        "targets": 24675,
-        "coarse": 21316,
-        "hits": 19332
-      },
-      "2-worldwide": {
-        "targets": 16285,
-        "coarse": 13399,
-        "hits": 12547
-      }
-    }
-  },
-  {
-    "replay": "9071",
-    "candidate": "reference",
-    "sha256": "45617a04194853751527bd547fb8e7a15f315931b0925d91fb5da20d326091e5",
-    "reward": 1,
-    "counts": {
-      "0-exclusive": {
-        "targets": 31312,
-        "coarse": 26687,
-        "hits": 24423
-      },
-      "0-worldwide": {
-        "targets": 9648,
-        "coarse": 7965,
-        "hits": 7529
-      },
-      "1-exclusive": {
-        "targets": 28274,
-        "coarse": 24349,
-        "hits": 22167
-      },
-      "1-worldwide": {
-        "targets": 12686,
-        "coarse": 10517,
-        "hits": 9913
-      },
-      "2-exclusive": {
-        "targets": 24807,
-        "coarse": 21419,
-        "hits": 19355
-      },
-      "2-worldwide": {
-        "targets": 16153,
-        "coarse": 13299,
-        "hits": 12447
-      }
-    }
-  },
-  {
-    "replay": "9072",
-    "candidate": "reference",
-    "sha256": "45617a04194853751527bd547fb8e7a15f315931b0925d91fb5da20d326091e5",
-    "reward": 1,
-    "counts": {
-      "0-exclusive": {
-        "targets": 31230,
-        "coarse": 26614,
-        "hits": 24441
-      },
-      "0-worldwide": {
-        "targets": 9730,
-        "coarse": 8086,
-        "hits": 7641
-      },
-      "1-exclusive": {
-        "targets": 28053,
-        "coarse": 24038,
-        "hits": 21822
-      },
-      "1-worldwide": {
-        "targets": 12907,
-        "coarse": 10694,
-        "hits": 10072
-      },
-      "2-exclusive": {
-        "targets": 24793,
-        "coarse": 21360,
-        "hits": 19276
-      },
-      "2-worldwide": {
-        "targets": 16167,
-        "coarse": 13271,
-        "hits": 12419
-      }
-    }
-  },
-  {
-    "replay": "9073",
-    "candidate": "reference",
-    "sha256": "45617a04194853751527bd547fb8e7a15f315931b0925d91fb5da20d326091e5",
-    "reward": 1,
-    "counts": {
-      "0-exclusive": {
-        "targets": 31280,
-        "coarse": 26755,
-        "hits": 24455
-      },
-      "0-worldwide": {
-        "targets": 9680,
-        "coarse": 8045,
-        "hits": 7590
-      },
-      "1-exclusive": {
-        "targets": 28063,
-        "coarse": 24068,
-        "hits": 21838
-      },
-      "1-worldwide": {
-        "targets": 12897,
-        "coarse": 10680,
-        "hits": 10099
-      },
-      "2-exclusive": {
-        "targets": 24696,
-        "coarse": 21376,
-        "hits": 19396
-      },
-      "2-worldwide": {
-        "targets": 16264,
-        "coarse": 13450,
-        "hits": 12628
-      }
-    }
-  },
-  {
-    "replay": "9074",
-    "candidate": "reference",
-    "sha256": "45617a04194853751527bd547fb8e7a15f315931b0925d91fb5da20d326091e5",
-    "reward": 1,
-    "counts": {
-      "0-exclusive": {
-        "targets": 31184,
-        "coarse": 26624,
-        "hits": 24462
-      },
-      "0-worldwide": {
-        "targets": 9776,
-        "coarse": 8042,
-        "hits": 7619
-      },
-      "1-exclusive": {
-        "targets": 28181,
-        "coarse": 24148,
-        "hits": 21962
-      },
-      "1-worldwide": {
-        "targets": 12779,
-        "coarse": 10599,
-        "hits": 9976
-      },
-      "2-exclusive": {
-        "targets": 24757,
-        "coarse": 21436,
-        "hits": 19362
-      },
-      "2-worldwide": {
-        "targets": 16203,
-        "coarse": 13323,
-        "hits": 12421
-      }
-    }
-  },
-  {
-    "replay": "9075",
-    "candidate": "reference",
-    "sha256": "45617a04194853751527bd547fb8e7a15f315931b0925d91fb5da20d326091e5",
-    "reward": 1,
-    "counts": {
-      "0-exclusive": {
-        "targets": 31198,
-        "coarse": 26506,
-        "hits": 24311
-      },
-      "0-worldwide": {
-        "targets": 9762,
-        "coarse": 8060,
-        "hits": 7633
-      },
-      "1-exclusive": {
-        "targets": 28227,
-        "coarse": 24183,
-        "hits": 22005
-      },
-      "1-worldwide": {
-        "targets": 12733,
-        "coarse": 10540,
-        "hits": 9912
-      },
-      "2-exclusive": {
-        "targets": 24789,
-        "coarse": 21475,
-        "hits": 19443
-      },
-      "2-worldwide": {
-        "targets": 16171,
-        "coarse": 13300,
-        "hits": 12448
-      }
-    }
-  },
-  {
-    "replay": "public",
-    "candidate": "one-market-regression",
-    "sha256": "8eb771206780f5205d1293e468ab2794c4e3f3a3e3a41d89ae06181cb238cdc5",
+    "candidate": "shared-as-worldwide",
+    "sha256": "18ff6eec349ab4450a4a532d01794a05642d6cda811a0bf94b9735ff69760ae8",
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6670,
-        "hits": 6078
+        "targets": 6713,
+        "coarse": 5613,
+        "hits": 5034
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1509,
+        "hits": 1392
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 1988,
-        "hits": 1886
-      },
-      "1-exclusive": {
-        "targets": 6998,
-        "coarse": 6048,
-        "hits": 5500
-      },
-      "1-worldwide": {
-        "targets": 3242,
-        "coarse": 2713,
-        "hits": 2529
-      },
-      "2-exclusive": {
-        "targets": 6169,
-        "coarse": 4844,
-        "hits": 4394
-      },
-      "2-worldwide": {
-        "targets": 4071,
-        "coarse": 3373,
-        "hits": 3174
-      }
-    }
-  },
-  {
-    "replay": "holdout",
-    "candidate": "one-market-regression",
-    "sha256": "8eb771206780f5205d1293e468ab2794c4e3f3a3e3a41d89ae06181cb238cdc5",
-    "reward": 0,
-    "counts": {
-      "0-exclusive": {
-        "targets": 31319,
-        "coarse": 26757,
-        "hits": 24544
-      },
-      "0-worldwide": {
-        "targets": 9641,
-        "coarse": 7948,
-        "hits": 7545
-      },
-      "1-exclusive": {
-        "targets": 28213,
-        "coarse": 24203,
-        "hits": 21945
-      },
-      "1-worldwide": {
-        "targets": 12747,
-        "coarse": 10614,
-        "hits": 10000
-      },
-      "2-exclusive": {
-        "targets": 24675,
-        "coarse": 19356,
-        "hits": 17526
-      },
-      "2-worldwide": {
-        "targets": 16285,
-        "coarse": 13393,
-        "hits": 12531
-      }
-    }
-  },
-  {
-    "replay": "public",
-    "candidate": "no-refinement",
-    "sha256": "c63bef9414589c6a22f1d9d4199861b9a61a3cd1fa3938951db9ceb273144f3a",
-    "reward": 0,
-    "counts": {
-      "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6670,
-        "hits": 3782
-      },
-      "0-worldwide": {
-        "targets": 2423,
-        "coarse": 1988,
+        "targets": 1736,
+        "coarse": 1424,
         "hits": 1328
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 6048,
-        "hits": 3303
+        "targets": 5889,
+        "coarse": 4914,
+        "hits": 4403
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1729,
+        "hits": 1611
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 2713,
-        "hits": 1806
+        "targets": 2259,
+        "coarse": 1867,
+        "hits": 1757
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 5403,
-        "hits": 2955
+        "targets": 5223,
+        "coarse": 4421,
+        "hits": 3968
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1767,
+        "hits": 1621
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 3373,
-        "hits": 2134
+        "targets": 2888,
+        "coarse": 2399,
+        "hits": 2247
       }
     }
   },
   {
     "replay": "holdout",
-    "candidate": "no-refinement",
-    "sha256": "c63bef9414589c6a22f1d9d4199861b9a61a3cd1fa3938951db9ceb273144f3a",
+    "candidate": "shared-as-worldwide",
+    "sha256": "18ff6eec349ab4450a4a532d01794a05642d6cda811a0bf94b9735ff69760ae8",
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 26757,
-        "hits": 15128
+        "targets": 27141,
+        "coarse": 22479,
+        "hits": 20287
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5719,
+        "hits": 5322
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 7948,
-        "hits": 5295
+        "targets": 6925,
+        "coarse": 5648,
+        "hits": 5275
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 24203,
-        "hits": 13453
+        "targets": 23724,
+        "coarse": 19751,
+        "hits": 17654
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6816,
+        "hits": 6340
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 10614,
-        "hits": 6920
+        "targets": 9004,
+        "coarse": 7275,
+        "hits": 6783
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 21316,
-        "hits": 11631
+        "targets": 20630,
+        "coarse": 17275,
+        "hits": 15443
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7315,
+        "hits": 6753
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 13399,
-        "hits": 8576
+        "targets": 11574,
+        "coarse": 9471,
+        "hits": 8743
       }
     }
   },
   {
     "replay": "public",
-    "candidate": "swapped-stages",
-    "sha256": "83439327a4172fa0ecab342855567c625e11fedc0922a07dbde0650655bd2862",
+    "candidate": "interpolated",
+    "sha256": "685da25e72d69c96b70d5a4bae082b02b8bf9684339c61daa7f071972dab263c",
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 390,
-        "hits": 390
+        "targets": 6713,
+        "coarse": 5689,
+        "hits": 5191
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1419,
+        "hits": 1298
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 231,
-        "hits": 231
+        "targets": 1736,
+        "coarse": 1417,
+        "hits": 1336
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 435,
-        "hits": 435
+        "targets": 5889,
+        "coarse": 5041,
+        "hits": 4564
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1697,
+        "hits": 1551
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 343,
-        "hits": 342
+        "targets": 2259,
+        "coarse": 1885,
+        "hits": 1786
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 436,
-        "hits": 436
+        "targets": 5223,
+        "coarse": 4469,
+        "hits": 4037
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1681,
+        "hits": 1519
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 523,
-        "hits": 520
+        "targets": 2888,
+        "coarse": 2415,
+        "hits": 2287
       }
     }
   },
   {
     "replay": "holdout",
-    "candidate": "swapped-stages",
-    "sha256": "83439327a4172fa0ecab342855567c625e11fedc0922a07dbde0650655bd2862",
+    "candidate": "interpolated",
+    "sha256": "685da25e72d69c96b70d5a4bae082b02b8bf9684339c61daa7f071972dab263c",
     "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 1580,
-        "hits": 1580
+        "targets": 27141,
+        "coarse": 22833,
+        "hits": 20815
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5467,
+        "hits": 5005
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 925,
-        "hits": 919
+        "targets": 6925,
+        "coarse": 5726,
+        "hits": 5390
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 1650,
-        "hits": 1650
+        "targets": 23724,
+        "coarse": 20045,
+        "hits": 18176
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6561,
+        "hits": 5971
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 1325,
-        "hits": 1314
+        "targets": 9004,
+        "coarse": 7423,
+        "hits": 6976
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 1763,
-        "hits": 1763
+        "targets": 20630,
+        "coarse": 17543,
+        "hits": 15790
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7001,
+        "hits": 6344
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 2039,
-        "hits": 2029
+        "targets": 11574,
+        "coarse": 9590,
+        "hits": 8984
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "uncalibrated-beam",
+    "sha256": "c42620294fa8c091f2cbf9bac1a2b051c9c53582e36f1a96c7a98804d96dc898",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 5696,
+        "hits": 5362
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1449,
+        "hits": 1333
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 1476,
+        "hits": 1403
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 5046,
+        "hits": 4752
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1629,
+        "hits": 1489
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 1881,
+        "hits": 1783
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 4538,
+        "hits": 4259
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1730,
+        "hits": 1563
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 2478,
+        "hits": 2368
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "uncalibrated-beam",
+    "sha256": "c42620294fa8c091f2cbf9bac1a2b051c9c53582e36f1a96c7a98804d96dc898",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22864,
+        "hits": 21539
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5498,
+        "hits": 5073
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5922,
+        "hits": 5652
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20188,
+        "hits": 18951
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6447,
+        "hits": 5917
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7607,
+        "hits": 7221
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17917,
+        "hits": 16822
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7016,
+        "hits": 6432
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9891,
+        "hits": 9398
       }
     }
   },
   {
     "replay": "public",
     "candidate": "alternate",
-    "sha256": "02db14a772b64fb7ca1a9290cd2dd7b3884eaa3e8f5fbafe3d51829d33baa1b9",
+    "sha256": "70b9edc0c4fd1513277f6607c20dc0f43a44c9b9fd6d6797dee6875a47ca0525",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6601,
-        "hits": 6225
+        "targets": 6713,
+        "coarse": 5610,
+        "hits": 5194
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1499,
+        "hits": 1411
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 2040,
-        "hits": 1930
+        "targets": 1736,
+        "coarse": 1464,
+        "hits": 1374
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 6034,
-        "hits": 5639
+        "targets": 5889,
+        "coarse": 4981,
+        "hits": 4588
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1684,
+        "hits": 1602
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 2735,
-        "hits": 2582
+        "targets": 2259,
+        "coarse": 1860,
+        "hits": 1747
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 5358,
-        "hits": 5031
+        "targets": 5223,
+        "coarse": 4484,
+        "hits": 4111
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1786,
+        "hits": 1682
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 3415,
-        "hits": 3263
+        "targets": 2888,
+        "coarse": 2459,
+        "hits": 2332
       }
     }
   },
   {
     "replay": "holdout",
     "candidate": "alternate",
-    "sha256": "02db14a772b64fb7ca1a9290cd2dd7b3884eaa3e8f5fbafe3d51829d33baa1b9",
+    "sha256": "70b9edc0c4fd1513277f6607c20dc0f43a44c9b9fd6d6797dee6875a47ca0525",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 26582,
-        "hits": 24998
+        "targets": 27141,
+        "coarse": 22608,
+        "hits": 20917
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5684,
+        "hits": 5420
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 8253,
-        "hits": 7813
+        "targets": 6925,
+        "coarse": 5872,
+        "hits": 5555
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 24297,
-        "hits": 22770
+        "targets": 23724,
+        "coarse": 19903,
+        "hits": 18322
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6650,
+        "hits": 6334
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 10702,
-        "hits": 10104
+        "targets": 9004,
+        "coarse": 7550,
+        "hits": 7067
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 21398,
-        "hits": 20054
+        "targets": 20630,
+        "coarse": 17674,
+        "hits": 16193
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7247,
+        "hits": 6860
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 13703,
-        "hits": 12967
+        "targets": 11574,
+        "coarse": 9812,
+        "hits": 9225
       }
     }
   },
   {
     "replay": "9071",
     "candidate": "alternate",
-    "sha256": "02db14a772b64fb7ca1a9290cd2dd7b3884eaa3e8f5fbafe3d51829d33baa1b9",
+    "sha256": "70b9edc0c4fd1513277f6607c20dc0f43a44c9b9fd6d6797dee6875a47ca0525",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 31312,
-        "coarse": 26557,
-        "hits": 25035
+        "targets": 27159,
+        "coarse": 22506,
+        "hits": 20813
+      },
+      "0-regional": {
+        "targets": 6891,
+        "coarse": 5637,
+        "hits": 5379
       },
       "0-worldwide": {
-        "targets": 9648,
-        "coarse": 8218,
-        "hits": 7801
+        "targets": 6910,
+        "coarse": 5910,
+        "hits": 5602
       },
       "1-exclusive": {
-        "targets": 28274,
-        "coarse": 24370,
-        "hits": 22879
+        "targets": 23910,
+        "coarse": 20255,
+        "hits": 18683
+      },
+      "1-regional": {
+        "targets": 8160,
+        "coarse": 6705,
+        "hits": 6351
       },
       "1-worldwide": {
-        "targets": 12686,
-        "coarse": 10760,
-        "hits": 10129
+        "targets": 8890,
+        "coarse": 7456,
+        "hits": 7039
       },
       "2-exclusive": {
-        "targets": 24807,
-        "coarse": 21598,
-        "hits": 20203
+        "targets": 20947,
+        "coarse": 17981,
+        "hits": 16600
+      },
+      "2-regional": {
+        "targets": 8667,
+        "coarse": 7190,
+        "hits": 6824
       },
       "2-worldwide": {
-        "targets": 16153,
-        "coarse": 13711,
-        "hits": 12942
+        "targets": 11346,
+        "coarse": 9585,
+        "hits": 8993
       }
     }
   },
   {
     "replay": "9072",
     "candidate": "alternate",
-    "sha256": "02db14a772b64fb7ca1a9290cd2dd7b3884eaa3e8f5fbafe3d51829d33baa1b9",
+    "sha256": "70b9edc0c4fd1513277f6607c20dc0f43a44c9b9fd6d6797dee6875a47ca0525",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 31230,
-        "coarse": 26429,
-        "hits": 24900
+        "targets": 27074,
+        "coarse": 22575,
+        "hits": 20904
+      },
+      "0-regional": {
+        "targets": 6959,
+        "coarse": 5730,
+        "hits": 5472
       },
       "0-worldwide": {
-        "targets": 9730,
-        "coarse": 8266,
-        "hits": 7873
+        "targets": 6927,
+        "coarse": 5929,
+        "hits": 5622
       },
       "1-exclusive": {
-        "targets": 28053,
-        "coarse": 24015,
-        "hits": 22601
+        "targets": 23698,
+        "coarse": 19998,
+        "hits": 18393
+      },
+      "1-regional": {
+        "targets": 8154,
+        "coarse": 6589,
+        "hits": 6257
       },
       "1-worldwide": {
-        "targets": 12907,
-        "coarse": 10857,
-        "hits": 10290
+        "targets": 9108,
+        "coarse": 7593,
+        "hits": 7143
       },
       "2-exclusive": {
-        "targets": 24793,
-        "coarse": 21580,
-        "hits": 20175
+        "targets": 20746,
+        "coarse": 17790,
+        "hits": 16348
+      },
+      "2-regional": {
+        "targets": 8679,
+        "coarse": 7123,
+        "hits": 6698
       },
       "2-worldwide": {
-        "targets": 16167,
-        "coarse": 13713,
-        "hits": 12979
+        "targets": 11535,
+        "coarse": 9805,
+        "hits": 9184
       }
     }
   },
   {
     "replay": "9073",
     "candidate": "alternate",
-    "sha256": "02db14a772b64fb7ca1a9290cd2dd7b3884eaa3e8f5fbafe3d51829d33baa1b9",
+    "sha256": "70b9edc0c4fd1513277f6607c20dc0f43a44c9b9fd6d6797dee6875a47ca0525",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 31280,
-        "coarse": 26504,
-        "hits": 24875
+        "targets": 26933,
+        "coarse": 22388,
+        "hits": 20654
+      },
+      "0-regional": {
+        "targets": 7074,
+        "coarse": 5803,
+        "hits": 5551
       },
       "0-worldwide": {
-        "targets": 9680,
-        "coarse": 8304,
-        "hits": 7876
+        "targets": 6953,
+        "coarse": 5918,
+        "hits": 5569
       },
       "1-exclusive": {
-        "targets": 28063,
-        "coarse": 24082,
-        "hits": 22664
+        "targets": 23740,
+        "coarse": 19979,
+        "hits": 18333
+      },
+      "1-regional": {
+        "targets": 8125,
+        "coarse": 6538,
+        "hits": 6200
       },
       "1-worldwide": {
-        "targets": 12897,
-        "coarse": 10859,
-        "hits": 10236
+        "targets": 9095,
+        "coarse": 7586,
+        "hits": 7155
       },
       "2-exclusive": {
-        "targets": 24696,
-        "coarse": 21438,
-        "hits": 20114
+        "targets": 20741,
+        "coarse": 17786,
+        "hits": 16321
+      },
+      "2-regional": {
+        "targets": 8686,
+        "coarse": 7229,
+        "hits": 6815
       },
       "2-worldwide": {
-        "targets": 16264,
-        "coarse": 13720,
-        "hits": 12986
+        "targets": 11533,
+        "coarse": 9849,
+        "hits": 9281
       }
     }
   },
   {
     "replay": "9074",
     "candidate": "alternate",
-    "sha256": "02db14a772b64fb7ca1a9290cd2dd7b3884eaa3e8f5fbafe3d51829d33baa1b9",
+    "sha256": "70b9edc0c4fd1513277f6607c20dc0f43a44c9b9fd6d6797dee6875a47ca0525",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 31184,
-        "coarse": 26474,
-        "hits": 24966
+        "targets": 27019,
+        "coarse": 22527,
+        "hits": 20862
+      },
+      "0-regional": {
+        "targets": 6955,
+        "coarse": 5731,
+        "hits": 5468
       },
       "0-worldwide": {
-        "targets": 9776,
-        "coarse": 8328,
-        "hits": 7933
+        "targets": 6986,
+        "coarse": 5933,
+        "hits": 5587
       },
       "1-exclusive": {
-        "targets": 28181,
-        "coarse": 24263,
-        "hits": 22755
+        "targets": 23828,
+        "coarse": 20212,
+        "hits": 18592
+      },
+      "1-regional": {
+        "targets": 8196,
+        "coarse": 6687,
+        "hits": 6356
       },
       "1-worldwide": {
-        "targets": 12779,
-        "coarse": 10711,
-        "hits": 10127
+        "targets": 8936,
+        "coarse": 7461,
+        "hits": 7033
       },
       "2-exclusive": {
-        "targets": 24757,
-        "coarse": 21555,
-        "hits": 20215
+        "targets": 20824,
+        "coarse": 17963,
+        "hits": 16516
+      },
+      "2-regional": {
+        "targets": 8622,
+        "coarse": 7123,
+        "hits": 6768
       },
       "2-worldwide": {
-        "targets": 16203,
-        "coarse": 13660,
-        "hits": 12914
+        "targets": 11514,
+        "coarse": 9758,
+        "hits": 9151
       }
     }
   },
   {
     "replay": "9075",
     "candidate": "alternate",
-    "sha256": "02db14a772b64fb7ca1a9290cd2dd7b3884eaa3e8f5fbafe3d51829d33baa1b9",
+    "sha256": "70b9edc0c4fd1513277f6607c20dc0f43a44c9b9fd6d6797dee6875a47ca0525",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 31198,
-        "coarse": 26485,
-        "hits": 24916
+        "targets": 26959,
+        "coarse": 22512,
+        "hits": 20727
+      },
+      "0-regional": {
+        "targets": 6971,
+        "coarse": 5716,
+        "hits": 5460
       },
       "0-worldwide": {
-        "targets": 9762,
-        "coarse": 8280,
-        "hits": 7863
+        "targets": 7030,
+        "coarse": 5992,
+        "hits": 5671
       },
       "1-exclusive": {
-        "targets": 28227,
-        "coarse": 24227,
-        "hits": 22724
+        "targets": 23788,
+        "coarse": 20017,
+        "hits": 18481
+      },
+      "1-regional": {
+        "targets": 8152,
+        "coarse": 6626,
+        "hits": 6298
       },
       "1-worldwide": {
-        "targets": 12733,
-        "coarse": 10751,
-        "hits": 10148
+        "targets": 9020,
+        "coarse": 7590,
+        "hits": 7183
       },
       "2-exclusive": {
-        "targets": 24789,
-        "coarse": 21627,
-        "hits": 20263
+        "targets": 20790,
+        "coarse": 17816,
+        "hits": 16391
+      },
+      "2-regional": {
+        "targets": 8623,
+        "coarse": 7074,
+        "hits": 6711
       },
       "2-worldwide": {
-        "targets": 16171,
-        "coarse": 13684,
-        "hits": 12916
+        "targets": 11547,
+        "coarse": 9790,
+        "hits": 9182
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "reference",
+    "sha256": "0130a45993e5f52f441781b734c906c35c4db1db1dd8b9eb531caae5b4c9729f",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 5665,
+        "hits": 5193
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1482,
+        "hits": 1371
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 1432,
+        "hits": 1337
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 5046,
+        "hits": 4648
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1740,
+        "hits": 1631
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 1887,
+        "hits": 1754
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 4512,
+        "hits": 4114
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1786,
+        "hits": 1656
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 2394,
+        "hits": 2250
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "reference",
+    "sha256": "0130a45993e5f52f441781b734c906c35c4db1db1dd8b9eb531caae5b4c9729f",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22913,
+        "hits": 21075
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5651,
+        "hits": 5269
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5690,
+        "hits": 5353
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20197,
+        "hits": 18426
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6832,
+        "hits": 6345
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7428,
+        "hits": 6958
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17592,
+        "hits": 15921
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7328,
+        "hits": 6821
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9461,
+        "hits": 8825
+      }
+    }
+  },
+  {
+    "replay": "9071",
+    "candidate": "reference",
+    "sha256": "0130a45993e5f52f441781b734c906c35c4db1db1dd8b9eb531caae5b4c9729f",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27159,
+        "coarse": 22922,
+        "hits": 21023
+      },
+      "0-regional": {
+        "targets": 6891,
+        "coarse": 5673,
+        "hits": 5275
+      },
+      "0-worldwide": {
+        "targets": 6910,
+        "coarse": 5675,
+        "hits": 5335
+      },
+      "1-exclusive": {
+        "targets": 23910,
+        "coarse": 20317,
+        "hits": 18592
+      },
+      "1-regional": {
+        "targets": 8160,
+        "coarse": 6767,
+        "hits": 6297
+      },
+      "1-worldwide": {
+        "targets": 8890,
+        "coarse": 7331,
+        "hits": 6868
+      },
+      "2-exclusive": {
+        "targets": 20947,
+        "coarse": 17957,
+        "hits": 16324
+      },
+      "2-regional": {
+        "targets": 8667,
+        "coarse": 7192,
+        "hits": 6678
+      },
+      "2-worldwide": {
+        "targets": 11346,
+        "coarse": 9355,
+        "hits": 8683
+      }
+    }
+  },
+  {
+    "replay": "9072",
+    "candidate": "reference",
+    "sha256": "0130a45993e5f52f441781b734c906c35c4db1db1dd8b9eb531caae5b4c9729f",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27074,
+        "coarse": 22875,
+        "hits": 21001
+      },
+      "0-regional": {
+        "targets": 6959,
+        "coarse": 5806,
+        "hits": 5457
+      },
+      "0-worldwide": {
+        "targets": 6927,
+        "coarse": 5731,
+        "hits": 5390
+      },
+      "1-exclusive": {
+        "targets": 23698,
+        "coarse": 20119,
+        "hits": 18351
+      },
+      "1-regional": {
+        "targets": 8154,
+        "coarse": 6774,
+        "hits": 6282
+      },
+      "1-worldwide": {
+        "targets": 9108,
+        "coarse": 7485,
+        "hits": 6989
+      },
+      "2-exclusive": {
+        "targets": 20746,
+        "coarse": 17724,
+        "hits": 16100
+      },
+      "2-regional": {
+        "targets": 8679,
+        "coarse": 7221,
+        "hits": 6666
+      },
+      "2-worldwide": {
+        "targets": 11535,
+        "coarse": 9520,
+        "hits": 8844
+      }
+    }
+  },
+  {
+    "replay": "9073",
+    "candidate": "reference",
+    "sha256": "0130a45993e5f52f441781b734c906c35c4db1db1dd8b9eb531caae5b4c9729f",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 26933,
+        "coarse": 22692,
+        "hits": 20803
+      },
+      "0-regional": {
+        "targets": 7074,
+        "coarse": 5869,
+        "hits": 5454
+      },
+      "0-worldwide": {
+        "targets": 6953,
+        "coarse": 5760,
+        "hits": 5428
+      },
+      "1-exclusive": {
+        "targets": 23740,
+        "coarse": 20099,
+        "hits": 18297
+      },
+      "1-regional": {
+        "targets": 8125,
+        "coarse": 6723,
+        "hits": 6251
+      },
+      "1-worldwide": {
+        "targets": 9095,
+        "coarse": 7482,
+        "hits": 7000
+      },
+      "2-exclusive": {
+        "targets": 20741,
+        "coarse": 17739,
+        "hits": 16082
+      },
+      "2-regional": {
+        "targets": 8686,
+        "coarse": 7215,
+        "hits": 6699
+      },
+      "2-worldwide": {
+        "targets": 11533,
+        "coarse": 9502,
+        "hits": 8895
+      }
+    }
+  },
+  {
+    "replay": "9074",
+    "candidate": "reference",
+    "sha256": "0130a45993e5f52f441781b734c906c35c4db1db1dd8b9eb531caae5b4c9729f",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27019,
+        "coarse": 22753,
+        "hits": 20926
+      },
+      "0-regional": {
+        "targets": 6955,
+        "coarse": 5773,
+        "hits": 5378
+      },
+      "0-worldwide": {
+        "targets": 6986,
+        "coarse": 5662,
+        "hits": 5379
+      },
+      "1-exclusive": {
+        "targets": 23828,
+        "coarse": 20179,
+        "hits": 18415
+      },
+      "1-regional": {
+        "targets": 8196,
+        "coarse": 6801,
+        "hits": 6332
+      },
+      "1-worldwide": {
+        "targets": 8936,
+        "coarse": 7397,
+        "hits": 6897
+      },
+      "2-exclusive": {
+        "targets": 20824,
+        "coarse": 17818,
+        "hits": 16162
+      },
+      "2-regional": {
+        "targets": 8622,
+        "coarse": 7163,
+        "hits": 6675
+      },
+      "2-worldwide": {
+        "targets": 11514,
+        "coarse": 9472,
+        "hits": 8848
+      }
+    }
+  },
+  {
+    "replay": "9075",
+    "candidate": "reference",
+    "sha256": "0130a45993e5f52f441781b734c906c35c4db1db1dd8b9eb531caae5b4c9729f",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 26959,
+        "coarse": 22758,
+        "hits": 20849
+      },
+      "0-regional": {
+        "targets": 6971,
+        "coarse": 5735,
+        "hits": 5320
+      },
+      "0-worldwide": {
+        "targets": 7030,
+        "coarse": 5789,
+        "hits": 5436
+      },
+      "1-exclusive": {
+        "targets": 23788,
+        "coarse": 20189,
+        "hits": 18378
+      },
+      "1-regional": {
+        "targets": 8152,
+        "coarse": 6812,
+        "hits": 6370
+      },
+      "1-worldwide": {
+        "targets": 9020,
+        "coarse": 7400,
+        "hits": 6938
+      },
+      "2-exclusive": {
+        "targets": 20790,
+        "coarse": 17766,
+        "hits": 16110
+      },
+      "2-regional": {
+        "targets": 8623,
+        "coarse": 7183,
+        "hits": 6642
+      },
+      "2-worldwide": {
+        "targets": 11547,
+        "coarse": 9503,
+        "hits": 8832
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "one-market-regression",
+    "sha256": "56f07139c84de0cf81eff56fb82f87c6eddbb4c7ce968448a2ebf60ddad7a79d",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 5665,
+        "hits": 5193
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1482,
+        "hits": 1371
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 1432,
+        "hits": 1337
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 5046,
+        "hits": 4648
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1740,
+        "hits": 1631
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 1887,
+        "hits": 1754
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 4071,
+        "hits": 3700
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1786,
+        "hits": 1655
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 2394,
+        "hits": 2249
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "one-market-regression",
+    "sha256": "56f07139c84de0cf81eff56fb82f87c6eddbb4c7ce968448a2ebf60ddad7a79d",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22913,
+        "hits": 21075
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5651,
+        "hits": 5269
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5690,
+        "hits": 5353
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20197,
+        "hits": 18426
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6832,
+        "hits": 6345
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7428,
+        "hits": 6958
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 15943,
+        "hits": 14392
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7325,
+        "hits": 6812
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9458,
+        "hits": 8818
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "regional-regression",
+    "sha256": "c0c703579d6d4594819ab77c230fcccc6d5af5c8a4c84f0833aa714e7d35d42e",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 5664,
+        "hits": 5188
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1288,
+        "hits": 1183
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 1429,
+        "hits": 1334
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 5045,
+        "hits": 4643
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1536,
+        "hits": 1430
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 1887,
+        "hits": 1754
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 4512,
+        "hits": 4114
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1786,
+        "hits": 1656
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 2394,
+        "hits": 2250
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "regional-regression",
+    "sha256": "c0c703579d6d4594819ab77c230fcccc6d5af5c8a4c84f0833aa714e7d35d42e",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22912,
+        "hits": 21061
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 4959,
+        "hits": 4606
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5689,
+        "hits": 5349
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20191,
+        "hits": 18416
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6102,
+        "hits": 5655
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7426,
+        "hits": 6955
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17592,
+        "hits": 15921
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7328,
+        "hits": 6821
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9461,
+        "hits": 8825
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "no-refinement",
+    "sha256": "0db279af0448bd3007ead4bba42908b1fe798543f82a3bc85a71bde484583b04",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 5665,
+        "hits": 3022
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1482,
+        "hits": 957
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 1432,
+        "hits": 937
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 5046,
+        "hits": 2656
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1740,
+        "hits": 1078
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 1887,
+        "hits": 1234
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 4512,
+        "hits": 2377
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1786,
+        "hits": 1108
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 2394,
+        "hits": 1512
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "no-refinement",
+    "sha256": "0db279af0448bd3007ead4bba42908b1fe798543f82a3bc85a71bde484583b04",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22913,
+        "hits": 12219
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5651,
+        "hits": 3538
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5690,
+        "hits": 3788
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20197,
+        "hits": 10578
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6832,
+        "hits": 4236
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7428,
+        "hits": 4819
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17592,
+        "hits": 9181
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7328,
+        "hits": 4554
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9461,
+        "hits": 6010
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "swapped-stages",
+    "sha256": "0bf9555503bca221755e566b5bb54467e97003c0238d61c72f0989a8b61d5f03",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 311,
+        "hits": 311
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 140,
+        "hits": 140
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 137,
+        "hits": 134
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 307,
+        "hits": 307
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 178,
+        "hits": 178
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 214,
+        "hits": 212
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 298,
+        "hits": 298
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 207,
+        "hits": 206
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 307,
+        "hits": 307
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "swapped-stages",
+    "sha256": "0bf9555503bca221755e566b5bb54467e97003c0238d61c72f0989a8b61d5f03",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 1329,
+        "hits": 1329
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 526,
+        "hits": 525
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 592,
+        "hits": 590
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 1282,
+        "hits": 1282
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 759,
+        "hits": 758
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 845,
+        "hits": 836
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 1313,
+        "hits": 1313
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 896,
+        "hits": 893
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 1329,
+        "hits": 1320
       }
     }
   },
   {
     "replay": "public",
     "candidate": "haswell",
-    "sha256": "417503fbba4009e0042db49c6ee51a48489aca3e646b8b92af7b8a632c73b36d",
+    "sha256": "58a63419f33b33dbc526d8d48e65523cb0aa804439883c3753c02a3a87493b89",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6689,
-        "hits": 6127
+        "targets": 6713,
+        "coarse": 5646,
+        "hits": 5212
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1495,
+        "hits": 1402
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 1985,
-        "hits": 1884
+        "targets": 1736,
+        "coarse": 1432,
+        "hits": 1355
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 6033,
-        "hits": 5532
+        "targets": 5889,
+        "coarse": 5014,
+        "hits": 4536
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1742,
+        "hits": 1620
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 2707,
-        "hits": 2534
+        "targets": 2259,
+        "coarse": 1879,
+        "hits": 1773
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 5405,
+        "targets": 5223,
+        "coarse": 4517,
+        "hits": 4102
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1771,
+        "hits": 1645
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 2413,
+        "hits": 2245
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "haswell",
+    "sha256": "58a63419f33b33dbc526d8d48e65523cb0aa804439883c3753c02a3a87493b89",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22828,
+        "hits": 21033
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5682,
+        "hits": 5317
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5708,
+        "hits": 5356
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20076,
+        "hits": 18251
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6826,
+        "hits": 6324
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7426,
+        "hits": 6934
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17631,
+        "hits": 15899
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7257,
+        "hits": 6755
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9458,
+        "hits": 8855
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "pilot-cedar",
+    "sha256": "3c56c1fe60df852bdccf5c64e1c2c88fb9d96acda8e47dc9fef3a3bfe6be6e06",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 5639,
+        "hits": 5381
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1506,
+        "hits": 1422
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 1469,
+        "hits": 1379
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 5050,
+        "hits": 4728
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1769,
+        "hits": 1657
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 1911,
+        "hits": 1804
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 4450,
+        "hits": 4171
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1798,
+        "hits": 1678
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 2479,
+        "hits": 2351
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "pilot-cedar",
+    "sha256": "3c56c1fe60df852bdccf5c64e1c2c88fb9d96acda8e47dc9fef3a3bfe6be6e06",
+    "reward": 1,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 23030,
+        "hits": 21811
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5853,
+        "hits": 5480
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5849,
+        "hits": 5491
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20133,
+        "hits": 18986
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6988,
+        "hits": 6558
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7514,
+        "hits": 7111
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17460,
+        "hits": 16301
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7482,
+        "hits": 7022
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9710,
+        "hits": 9172
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "cedar-initial",
+    "sha256": "7ec0c98afa1f015c92b75bf9e1ff9dec1cf06652504aef5ffa18fd26cfc57fd9",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 5683,
+        "hits": 5376
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1198,
+        "hits": 1023
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 1188,
+        "hits": 1036
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 5133,
         "hits": 4868
       },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1377,
+        "hits": 1155
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 1549,
+        "hits": 1363
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 4683,
+        "hits": 4434
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1472,
+        "hits": 1242
+      },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 3373,
-        "hits": 3190
+        "targets": 2888,
+        "coarse": 2014,
+        "hits": 1804
       }
     }
   },
   {
     "replay": "holdout",
-    "candidate": "haswell",
-    "sha256": "417503fbba4009e0042db49c6ee51a48489aca3e646b8b92af7b8a632c73b36d",
-    "reward": 1,
+    "candidate": "cedar-initial",
+    "sha256": "7ec0c98afa1f015c92b75bf9e1ff9dec1cf06652504aef5ffa18fd26cfc57fd9",
+    "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 26793,
-        "hits": 24545
+        "targets": 27141,
+        "coarse": 22878,
+        "hits": 21565
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 4671,
+        "hits": 4004
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 7948,
-        "hits": 7552
+        "targets": 6925,
+        "coarse": 4851,
+        "hits": 4299
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 24168,
-        "hits": 22011
+        "targets": 23724,
+        "coarse": 20741,
+        "hits": 19583
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 5442,
+        "hits": 4636
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 10625,
-        "hits": 10021
+        "targets": 9004,
+        "coarse": 6163,
+        "hits": 5427
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 21297,
-        "hits": 19290
+        "targets": 20630,
+        "coarse": 18373,
+        "hits": 17461
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 5842,
+        "hits": 5004
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 13401,
-        "hits": 12573
+        "targets": 11574,
+        "coarse": 7910,
+        "hits": 7043
       }
     }
   },
   {
     "replay": "public",
-    "candidate": "pilot-maple",
-    "sha256": "edb4a8cdb1ada7b1c820a2c820de55999f80461a1c6025ff059e795045f7aa83",
+    "candidate": "pilot-pine",
+    "sha256": "f2cc8937eef618a165b307e0de0574e1c59eadbcc775501dc4dc996f7efadd37",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6804,
-        "hits": 6386
+        "targets": 6713,
+        "coarse": 5805,
+        "hits": 5438
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1515,
+        "hits": 1432
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 2065,
-        "hits": 1994
+        "targets": 1736,
+        "coarse": 1459,
+        "hits": 1384
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 6159,
-        "hits": 5797
+        "targets": 5889,
+        "coarse": 5179,
+        "hits": 4854
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1794,
+        "hits": 1695
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 2809,
-        "hits": 2726
+        "targets": 2259,
+        "coarse": 1951,
+        "hits": 1860
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 5548,
-        "hits": 5185
+        "targets": 5223,
+        "coarse": 4661,
+        "hits": 4317
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1865,
+        "hits": 1765
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 3486,
-        "hits": 3373
+        "targets": 2888,
+        "coarse": 2512,
+        "hits": 2394
       }
     }
   },
   {
     "replay": "holdout",
-    "candidate": "pilot-maple",
-    "sha256": "edb4a8cdb1ada7b1c820a2c820de55999f80461a1c6025ff059e795045f7aa83",
+    "candidate": "pilot-pine",
+    "sha256": "f2cc8937eef618a165b307e0de0574e1c59eadbcc775501dc4dc996f7efadd37",
     "reward": 1,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 27355,
-        "hits": 25807
+        "targets": 27141,
+        "coarse": 23415,
+        "hits": 21958
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5903,
+        "hits": 5636
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 8405,
-        "hits": 8135
+        "targets": 6925,
+        "coarse": 5831,
+        "hits": 5562
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 24940,
-        "hits": 23401
+        "targets": 23724,
+        "coarse": 20691,
+        "hits": 19330
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 7101,
+        "hits": 6757
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 10941,
-        "hits": 10594
+        "targets": 9004,
+        "coarse": 7721,
+        "hits": 7384
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 22127,
-        "hits": 20695
+        "targets": 20630,
+        "coarse": 18200,
+        "hits": 16842
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7610,
+        "hits": 7224
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 13933,
-        "hits": 13486
+        "targets": 11574,
+        "coarse": 9942,
+        "hits": 9500
       }
     }
   },
   {
     "replay": "public",
-    "candidate": "pilot-iris",
-    "sha256": "6a78c907f702c0e11dd51f7be847fbc19109d0770f84c4f761e9b1d46efa336b",
-    "reward": 1,
+    "candidate": "pine-initial",
+    "sha256": "0fad2bcf5ffbadb570abeaed09056446a27a20fbc3f836865ea4e3ca4b549290",
+    "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 7817,
-        "coarse": 6678,
-        "hits": 6262
+        "targets": 6713,
+        "coarse": 5600,
+        "hits": 5292
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1200,
+        "hits": 1057
       },
       "0-worldwide": {
-        "targets": 2423,
-        "coarse": 2018,
-        "hits": 1940
+        "targets": 1736,
+        "coarse": 1088,
+        "hits": 962
       },
       "1-exclusive": {
-        "targets": 6998,
-        "coarse": 6076,
-        "hits": 5651
+        "targets": 5889,
+        "coarse": 5028,
+        "hits": 4767
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1466,
+        "hits": 1325
       },
       "1-worldwide": {
-        "targets": 3242,
-        "coarse": 2721,
-        "hits": 2617
+        "targets": 2259,
+        "coarse": 1551,
+        "hits": 1408
       },
       "2-exclusive": {
-        "targets": 6169,
-        "coarse": 5391,
-        "hits": 5067
+        "targets": 5223,
+        "coarse": 4575,
+        "hits": 4345
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1534,
+        "hits": 1348
       },
       "2-worldwide": {
-        "targets": 4071,
-        "coarse": 3419,
-        "hits": 3289
+        "targets": 2888,
+        "coarse": 2034,
+        "hits": 1835
       }
     }
   },
   {
     "replay": "holdout",
-    "candidate": "pilot-iris",
-    "sha256": "6a78c907f702c0e11dd51f7be847fbc19109d0770f84c4f761e9b1d46efa336b",
-    "reward": 1,
+    "candidate": "pine-initial",
+    "sha256": "0fad2bcf5ffbadb570abeaed09056446a27a20fbc3f836865ea4e3ca4b549290",
+    "reward": 0,
     "counts": {
       "0-exclusive": {
-        "targets": 31319,
-        "coarse": 26941,
-        "hits": 25271
+        "targets": 27141,
+        "coarse": 22735,
+        "hits": 21551
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 4587,
+        "hits": 4019
       },
       "0-worldwide": {
-        "targets": 9641,
-        "coarse": 7968,
-        "hits": 7699
+        "targets": 6925,
+        "coarse": 4372,
+        "hits": 3932
       },
       "1-exclusive": {
-        "targets": 28213,
-        "coarse": 24468,
-        "hits": 22902
+        "targets": 23724,
+        "coarse": 20251,
+        "hits": 19153
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 5791,
+        "hits": 5161
       },
       "1-worldwide": {
-        "targets": 12747,
-        "coarse": 10830,
-        "hits": 10452
+        "targets": 9004,
+        "coarse": 6028,
+        "hits": 5367
       },
       "2-exclusive": {
-        "targets": 24675,
-        "coarse": 21709,
-        "hits": 20337
+        "targets": 20630,
+        "coarse": 18224,
+        "hits": 17206
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 6310,
+        "hits": 5619
       },
       "2-worldwide": {
-        "targets": 16285,
-        "coarse": 13813,
-        "hits": 13320
+        "targets": 11574,
+        "coarse": 8056,
+        "hits": 7226
+      }
+    }
+  },
+  {
+    "replay": "public",
+    "candidate": "pine-intermediate",
+    "sha256": "4e73dd145294f28d56f6b1c606eda3cc00fcd0b0f3388d8b24c244ca049af9c3",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 6713,
+        "coarse": 5566,
+        "hits": 5193
+      },
+      "0-regional": {
+        "targets": 1791,
+        "coarse": 1425,
+        "hits": 1333
+      },
+      "0-worldwide": {
+        "targets": 1736,
+        "coarse": 1341,
+        "hits": 1283
+      },
+      "1-exclusive": {
+        "targets": 5889,
+        "coarse": 5007,
+        "hits": 4649
+      },
+      "1-regional": {
+        "targets": 2092,
+        "coarse": 1695,
+        "hits": 1571
+      },
+      "1-worldwide": {
+        "targets": 2259,
+        "coarse": 1798,
+        "hits": 1715
+      },
+      "2-exclusive": {
+        "targets": 5223,
+        "coarse": 4542,
+        "hits": 4208
+      },
+      "2-regional": {
+        "targets": 2129,
+        "coarse": 1741,
+        "hits": 1605
+      },
+      "2-worldwide": {
+        "targets": 2888,
+        "coarse": 2311,
+        "hits": 2175
+      }
+    }
+  },
+  {
+    "replay": "holdout",
+    "candidate": "pine-intermediate",
+    "sha256": "4e73dd145294f28d56f6b1c606eda3cc00fcd0b0f3388d8b24c244ca049af9c3",
+    "reward": 0,
+    "counts": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22735,
+        "hits": 21199
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5396,
+        "hits": 4998
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5302,
+        "hits": 5022
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20165,
+        "hits": 18601
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6614,
+        "hits": 6176
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7220,
+        "hits": 6843
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17927,
+        "hits": 16490
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7077,
+        "hits": 6524
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9200,
+        "hits": 8694
       }
     }
   }

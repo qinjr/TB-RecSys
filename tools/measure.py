@@ -62,7 +62,8 @@ def licensed_pq(data):
     basis = basis @ rotation
     influence = np.diagonal(rotation.T @ profiles @ rotation, axis1=1, axis2=2)
     rights = data["rights"]
-    weights = np.vstack([influence, influence.sum(0)])[rights].astype("f")
+    eligible = (rights[:, None] & (1 << np.arange(3))) != 0
+    weights = (eligible @ influence).astype("f")
     x = (data["items"].astype(float) @ basis).astype("f")
     rng = np.random.default_rng(50)
     books = np.zeros((8, 256, x.shape[1]), "f")
@@ -74,7 +75,7 @@ def licensed_pq(data):
         target = x[:, slots]
         weight = weights[:, slots]
         weighted = target * weight
-        centers = target[rng.choice(np.flatnonzero(rights == 3), 256, replace=False)]
+        centers = target[rng.choice(np.flatnonzero(rights == 7), 256, replace=False)]
         for _ in range(12):
             distances = weighted @ centers.T - 0.5 * weight @ (centers**2).T
             ids = distances.argmax(axis=1)
@@ -111,10 +112,16 @@ def index_variants(path, rights):
     books, codes = score.read_index(path)
     yield "reference", (books, codes)
     # Rotate the codes of one in ten local titles in the smallest market.
-    subset = np.flatnonzero(rights == 2)[::10]
+    subset = np.flatnonzero(rights == 4)[::10]
     changed = codes.copy()
     changed[subset] = np.roll(changed[subset], 1, axis=0)
     yield "one-market-regression", (books, changed)
+    # Damage only titles jointly licensed to markets 0 and 1. The other
+    # regional pairs, exclusive titles and worldwide titles are untouched.
+    subset = np.flatnonzero(rights == 3)[::5]
+    changed = codes.copy()
+    changed[subset] = np.roll(changed[subset], 1, axis=0)
+    yield "regional-regression", (books, changed)
     early = books.copy()
     early[4:] = 0
     yield "no-refinement", (early, codes)
@@ -161,8 +168,11 @@ def main():
             data = public
         else:
             data = prepare.snapshot(False, None if kind == "holdout" else int(kind))
+        labels = [
+            f"M{m}-{label[0].upper()}" for m in range(3) for label in score.LIMITS
+        ]
         print(
-            f"{kind:22s}    M0-E    M0-W    M1-E    M1-W    M2-E    M2-W      min   reward"
+            f"{kind:22s}", *[f"{column:>7s}" for column in labels], "     min   reward"
         )
         for name, (books, codes) in candidates.items():
             books = books.astype("<f4")

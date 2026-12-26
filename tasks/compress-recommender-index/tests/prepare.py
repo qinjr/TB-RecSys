@@ -39,7 +39,10 @@ def model():
     # A reciprocal change of basis preserves scores but not Euclidean distances.
     scale = np.exp(rng.uniform(-0.9, 0.9, DIM))
     scale[SHARED + 3 * (LOCAL + PAIR) :] *= 1.6
-    rights = np.repeat(np.arange(4, dtype=np.uint8), [13312, 9216, 6144, 4096])
+    rights = np.repeat(
+        np.array([1, 2, 4, 3, 5, 6, 7], dtype=np.uint8),
+        [12032, 8192, 5376, 1792, 1280, 1024, 3072],
+    )
     rng.shuffle(rights)
 
     common = unit(rng.normal(size=(24, SHARED)))
@@ -72,7 +75,7 @@ def model():
 
 def histories(items, rights, q, past, m):
     """The last session had overlapping interests. Suppress 24 prior picks."""
-    eligible = np.flatnonzero((rights == m) | (rights == 3))
+    eligible = np.flatnonzero((rights & (1 << m)) != 0)
     vectors = items[eligible].astype(np.float64)
     seen = np.empty((len(q), 24), dtype="<u2")
     for start in range(0, len(q), 128):

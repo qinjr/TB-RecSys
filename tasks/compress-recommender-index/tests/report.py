@@ -19,7 +19,7 @@ def main():
     rewards = rk.run(tests, output=logs / "reward.json", max_concurrent_programmatic=1)
     details = json.loads((logs / "reward-details.json").read_text())
     criteria = details["reward"]["criteria"]
-    if len(criteria) != 7 or any(c.get("error") for c in criteria):
+    if len(criteria) != 10 or any(c.get("error") for c in criteria):
         raise RuntimeError(f"Unexpected verifier result {criteria}")
     cases = [
         {

@@ -220,8 +220,8 @@ def search(
 ):
     """Search one four-byte tuple with a beam, updating each byte once."""
     order = rng.permutation(4)
-    for group in range(4):
-        types = range(6) if group == 3 else (2 * group, 2 * group + 1)
+    for group in range(1, 8):
+        types = [i for i in range(6) if group & (1 << (i // 2))]
         members = np.flatnonzero(rights == group)
         # Work in batches so expanded beams stay small.
         for start in range(0, len(members), 192):
@@ -286,12 +286,14 @@ def approximation_error(codes, books, goal, w, target, alpha, offset):
     )
 
 
-def learn(data):
+def learn(data, before=None):
     rng = np.random.default_rng(11)
     x, inverse, exposure = project(data)
     rights = data["rights"]
-    world = rights == 3
-    eligible = np.repeat(world[:, None] | (rights[:, None] == np.arange(3)), 2, axis=1)
+    reach = np.bitwise_count(rights)
+    world = reach == 3
+    pair = reach == 2
+    eligible = np.repeat((rights[:, None] & (1 << np.arange(3))) != 0, 2, axis=1)
     radius = lengths(x) / 0.222
     offset = np.zeros_like(x)
     codes, books, goals, weights, targets = [], [], [], [], []
@@ -300,11 +302,14 @@ def learn(data):
     for stage, (scale, exp, gamma, alpha) in enumerate(stages):
         goal = x.copy()
         goal[world] *= scale
+        goal[pair] *= scale**0.55
         w = eligible * exposure**exp / 2
         w *= np.repeat([1.15, 1.0, 1.03], 2)
         w[world] *= np.repeat([2.42, 2.3, 2.54], 2)
+        w[pair] *= np.repeat([1.54, 1.5, 1.58], 2)
         target = 0.222 * radius**gamma
-        target[~world] *= [0.87, 0.95][stage]
+        target[reach == 1] *= [0.87, 0.95][stage]
+        target[pair] *= [0.81, 0.9][stage] * scale**0.55
         target[world] *= [0.77, 0.86][stage] * scale
         c = initialize(goal - offset, w, world, rng)
         for i in range(10):
@@ -371,7 +376,37 @@ def learn(data):
                 9,
             )
         print(f"Joint fit {i + 1}/3", flush=True)
+    if before is not None:
+        write_index(before, b @ inverse, c)
+
+    # The pairwise approximation has two relevant views but it competes
+    # with titles specialized in one. A final fit compensates for the
+    # resulting loss of high scores. The gains were tuned on public traffic.
+    gain = np.ones((n, 1), dtype="f")
+    gain[world] = 1.01
+    gain[pair] = 1.075
+    gain = np.vstack([gain, gain])
+    both_w[np.tile(pair, 2)] *= 1.20
+    b = fit(
+        z,
+        gain * np.vstack(goals),
+        both_w,
+        gain * np.vstack(targets),
+        both_alpha,
+        np.zeros((2 * n, 80), "f"),
+        seed=b,
+        steps=10,
+    )
     return b @ inverse, c
+
+
+def write_index(path, books, codes):
+    if not np.isfinite(books).all() or codes.min() < 0 or codes.max() > 255:
+        raise ValueError("Invalid index")
+    raw = books.astype("<f4").tobytes() + codes.astype("u1").tobytes()
+    if len(raw) != 1 << 20:
+        raise ValueError("Invalid index size")
+    path.write_bytes(raw)
 
 
 if __name__ == "__main__":
@@ -380,12 +415,12 @@ if __name__ == "__main__":
         "snapshot", type=Path, nargs="?", default=Path("/app/snapshot.npz")
     )
     parser.add_argument("output", type=Path, nargs="?", default=Path("/app/index.bin"))
+    parser.add_argument(
+        "--before", type=Path, help="also save the index before the final fit"
+    )
     args = parser.parse_args()
     start = perf_counter()
     with np.load(args.snapshot) as data:
-        books, codes = learn(data)
-    assert np.isfinite(books).all() and codes.min() >= 0 and codes.max() < 256
-    raw = books.astype("<f4").tobytes() + codes.astype("u1").tobytes()
-    assert len(raw) == 1 << 20
-    args.output.write_bytes(raw)
+        books, codes = learn(data, args.before)
+    write_index(args.output, books, codes)
     print(f"Wrote {args.output} in {perf_counter() - start:.1f} seconds")

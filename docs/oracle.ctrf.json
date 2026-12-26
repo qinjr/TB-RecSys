@@ -14,48 +14,66 @@
         "name": "market-0-exclusive",
         "status": "passed",
         "duration": 0,
-        "message": "26757/31319 survived the first cut, 24544/31319 retained, recall 0.78367764, minimum 0.75"
+        "message": "22913/27141 survived the first cut, 21075/27141 retained, recall 0.77650050, minimum 0.75"
+      },
+      {
+        "name": "market-0-regional",
+        "status": "passed",
+        "duration": 0,
+        "message": "5651/6894 survived the first cut, 5269/6894 retained, recall 0.76428779, minimum 0.75"
       },
       {
         "name": "market-0-worldwide",
         "status": "passed",
         "duration": 0,
-        "message": "7948/9641 survived the first cut, 7545/9641 retained, recall 0.78259517, minimum 0.75"
+        "message": "5690/6925 survived the first cut, 5353/6925 retained, recall 0.77299639, minimum 0.75"
       },
       {
         "name": "market-1-exclusive",
         "status": "passed",
         "duration": 0,
-        "message": "24203/28213 survived the first cut, 21945/28213 retained, recall 0.77783291, minimum 0.75"
+        "message": "20197/23724 survived the first cut, 18426/23724 retained, recall 0.77668184, minimum 0.75"
+      },
+      {
+        "name": "market-1-regional",
+        "status": "passed",
+        "duration": 0,
+        "message": "6832/8232 survived the first cut, 6345/8232 retained, recall 0.77077259, minimum 0.75"
       },
       {
         "name": "market-1-worldwide",
         "status": "passed",
         "duration": 0,
-        "message": "10614/12747 survived the first cut, 10000/12747 retained, recall 0.78449831, minimum 0.75"
+        "message": "7428/9004 survived the first cut, 6958/9004 retained, recall 0.77276766, minimum 0.75"
       },
       {
         "name": "market-2-exclusive",
         "status": "passed",
         "duration": 0,
-        "message": "21316/24675 survived the first cut, 19332/24675 retained, recall 0.78346505, minimum 0.75"
+        "message": "17592/20630 survived the first cut, 15921/20630 retained, recall 0.77174018, minimum 0.75"
+      },
+      {
+        "name": "market-2-regional",
+        "status": "passed",
+        "duration": 0,
+        "message": "7328/8756 survived the first cut, 6821/8756 retained, recall 0.77900868, minimum 0.75"
       },
       {
         "name": "market-2-worldwide",
         "status": "passed",
         "duration": 0,
-        "message": "13399/16285 survived the first cut, 12547/16285 retained, recall 0.77046362, minimum 0.75"
+        "message": "9461/11574 survived the first cut, 8825/11574 retained, recall 0.76248488, minimum 0.75"
       }
     ],
     "summary": {
-      "tests": 7,
-      "passed": 7,
+      "tests": 10,
+      "passed": 10,
       "failed": 0,
       "skipped": 0,
       "pending": 0,
       "other": 0,
-      "start": 1798294096748,
-      "stop": 1798294151054
+      "start": 1798299476815,
+      "stop": 1798299539174
     }
   }
 }

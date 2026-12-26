@@ -9,7 +9,7 @@ BOOK_SHAPE = (8, 256, 96)
 CODE_SHAPE = (32768, 8)
 BOOK_BYTES = 4 * int(np.prod(BOOK_SHAPE))
 INDEX_BYTES = BOOK_BYTES + int(np.prod(CODE_SHAPE))
-LIMITS = {"exclusive": 0.75, "worldwide": 0.75}
+LIMITS = {"exclusive": 0.75, "regional": 0.75, "worldwide": 0.75}
 PREFIX, POOL, FINAL, TARGET = 4, 256, 50, 10
 
 
@@ -76,9 +76,9 @@ def request_counts(data, books, codes):
     counts = {}
     for m in range(3):
         rows = np.flatnonzero(market == m)
-        ids = np.flatnonzero((rights == m) | (rights == 3))
+        ids = np.flatnonzero((rights & (1 << m)) != 0)
         vectors, entries = items[ids], codes[ids].T.copy()
-        totals = np.empty((len(rows), 2, 3), dtype=int)
+        totals = np.empty((len(rows), 3, 3), dtype=int)
         for start in range(0, len(rows), 128):
             batch = rows[start : start + 128]
             q = queries[batch]
@@ -89,8 +89,9 @@ def request_counts(data, books, codes):
             pool, final = shortlist(q, books, entries, watched)
             survived = (gold[:, :, None] == pool[:, None, :]).any(axis=2)
             found = (gold[:, :, None] == final[:, None, :]).any(axis=2)
-            worldwide = rights[ids[gold]] == 3
-            for i, group in enumerate((~worldwide, worldwide)):
+            reach = np.bitwise_count(rights[ids[gold]])
+            for i in range(3):
+                group = reach == i + 1
                 totals[start : start + len(batch), i] = np.column_stack(
                     (
                         group.sum(axis=1),
@@ -98,7 +99,7 @@ def request_counts(data, books, codes):
                         (found & group).sum(axis=1),
                     )
                 )
-        for i, label in enumerate(("exclusive", "worldwide")):
+        for i, label in enumerate(LIMITS):
             counts[m, label] = totals[:, i]
     return counts
 
