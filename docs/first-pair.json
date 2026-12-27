@@ -1,0 +1,1149 @@
+{
+  "replay": "holdout",
+  "sha256": {
+    "A": "ee4d5acc59c1e4a4ce297e79d9a7b3ec7c2ca82d13b99db0fb37d8ac4f31ca49",
+    "B": "94559fa8936b155f2185bd8891630dad51b6ea9eeeb31758182fc538d1b224eb"
+  },
+  "counts": {
+    "AA": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22756,
+        "hits": 20690
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5493,
+        "hits": 5250
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5446,
+        "hits": 5222
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20051,
+        "hits": 18013
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6588,
+        "hits": 6274
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7207,
+        "hits": 6891
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17818,
+        "hits": 16085
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7040,
+        "hits": 6722
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9119,
+        "hits": 8703
+      }
+    },
+    "AB": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 22756,
+        "hits": 21169
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5493,
+        "hits": 5123
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5446,
+        "hits": 5099
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20051,
+        "hits": 18668
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6588,
+        "hits": 6141
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7207,
+        "hits": 6728
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17818,
+        "hits": 16575
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7040,
+        "hits": 6516
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9119,
+        "hits": 8517
+      }
+    },
+    "BA": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 23234,
+        "hits": 21725
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5542,
+        "hits": 5062
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5481,
+        "hits": 4906
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20374,
+        "hits": 19007
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6677,
+        "hits": 6073
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7212,
+        "hits": 6525
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17988,
+        "hits": 16846
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7239,
+        "hits": 6585
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9533,
+        "hits": 8428
+      }
+    },
+    "BB": {
+      "0-exclusive": {
+        "targets": 27141,
+        "coarse": 23234,
+        "hits": 20457
+      },
+      "0-regional": {
+        "targets": 6894,
+        "coarse": 5542,
+        "hits": 5093
+      },
+      "0-worldwide": {
+        "targets": 6925,
+        "coarse": 5481,
+        "hits": 5105
+      },
+      "1-exclusive": {
+        "targets": 23724,
+        "coarse": 20374,
+        "hits": 17803
+      },
+      "1-regional": {
+        "targets": 8232,
+        "coarse": 6677,
+        "hits": 6104
+      },
+      "1-worldwide": {
+        "targets": 9004,
+        "coarse": 7212,
+        "hits": 6641
+      },
+      "2-exclusive": {
+        "targets": 20630,
+        "coarse": 17988,
+        "hits": 15701
+      },
+      "2-regional": {
+        "targets": 8756,
+        "coarse": 7239,
+        "hits": 6497
+      },
+      "2-worldwide": {
+        "targets": 11574,
+        "coarse": 9533,
+        "hits": 8737
+      }
+    }
+  },
+  "extra": {
+    "9071": {
+      "AA": {
+        "0-exclusive": {
+          "targets": 27159,
+          "coarse": 22568,
+          "hits": 20472
+        },
+        "0-regional": {
+          "targets": 6891,
+          "coarse": 5539,
+          "hits": 5291
+        },
+        "0-worldwide": {
+          "targets": 6910,
+          "coarse": 5508,
+          "hits": 5268
+        },
+        "1-exclusive": {
+          "targets": 23910,
+          "coarse": 20356,
+          "hits": 18243
+        },
+        "1-regional": {
+          "targets": 8160,
+          "coarse": 6519,
+          "hits": 6201
+        },
+        "1-worldwide": {
+          "targets": 8890,
+          "coarse": 7013,
+          "hits": 6722
+        },
+        "2-exclusive": {
+          "targets": 20947,
+          "coarse": 18198,
+          "hits": 16381
+        },
+        "2-regional": {
+          "targets": 8667,
+          "coarse": 7016,
+          "hits": 6664
+        },
+        "2-worldwide": {
+          "targets": 11346,
+          "coarse": 9016,
+          "hits": 8620
+        }
+      },
+      "AB": {
+        "0-exclusive": {
+          "targets": 27159,
+          "coarse": 22568,
+          "hits": 21008
+        },
+        "0-regional": {
+          "targets": 6891,
+          "coarse": 5539,
+          "hits": 5147
+        },
+        "0-worldwide": {
+          "targets": 6910,
+          "coarse": 5508,
+          "hits": 5145
+        },
+        "1-exclusive": {
+          "targets": 23910,
+          "coarse": 20356,
+          "hits": 18897
+        },
+        "1-regional": {
+          "targets": 8160,
+          "coarse": 6519,
+          "hits": 6109
+        },
+        "1-worldwide": {
+          "targets": 8890,
+          "coarse": 7013,
+          "hits": 6562
+        },
+        "2-exclusive": {
+          "targets": 20947,
+          "coarse": 18198,
+          "hits": 16989
+        },
+        "2-regional": {
+          "targets": 8667,
+          "coarse": 7016,
+          "hits": 6465
+        },
+        "2-worldwide": {
+          "targets": 11346,
+          "coarse": 9016,
+          "hits": 8434
+        }
+      },
+      "BA": {
+        "0-exclusive": {
+          "targets": 27159,
+          "coarse": 23189,
+          "hits": 21609
+        },
+        "0-regional": {
+          "targets": 6891,
+          "coarse": 5586,
+          "hits": 5119
+        },
+        "0-worldwide": {
+          "targets": 6910,
+          "coarse": 5480,
+          "hits": 4927
+        },
+        "1-exclusive": {
+          "targets": 23910,
+          "coarse": 20605,
+          "hits": 19174
+        },
+        "1-regional": {
+          "targets": 8160,
+          "coarse": 6602,
+          "hits": 6035
+        },
+        "1-worldwide": {
+          "targets": 8890,
+          "coarse": 7221,
+          "hits": 6475
+        },
+        "2-exclusive": {
+          "targets": 20947,
+          "coarse": 18299,
+          "hits": 17112
+        },
+        "2-regional": {
+          "targets": 8667,
+          "coarse": 7168,
+          "hits": 6548
+        },
+        "2-worldwide": {
+          "targets": 11346,
+          "coarse": 9240,
+          "hits": 8250
+        }
+      },
+      "BB": {
+        "0-exclusive": {
+          "targets": 27159,
+          "coarse": 23189,
+          "hits": 20417
+        },
+        "0-regional": {
+          "targets": 6891,
+          "coarse": 5586,
+          "hits": 5070
+        },
+        "0-worldwide": {
+          "targets": 6910,
+          "coarse": 5480,
+          "hits": 5124
+        },
+        "1-exclusive": {
+          "targets": 23910,
+          "coarse": 20605,
+          "hits": 18012
+        },
+        "1-regional": {
+          "targets": 8160,
+          "coarse": 6602,
+          "hits": 6028
+        },
+        "1-worldwide": {
+          "targets": 8890,
+          "coarse": 7221,
+          "hits": 6695
+        },
+        "2-exclusive": {
+          "targets": 20947,
+          "coarse": 18299,
+          "hits": 15987
+        },
+        "2-regional": {
+          "targets": 8667,
+          "coarse": 7168,
+          "hits": 6398
+        },
+        "2-worldwide": {
+          "targets": 11346,
+          "coarse": 9240,
+          "hits": 8488
+        }
+      }
+    },
+    "9072": {
+      "AA": {
+        "0-exclusive": {
+          "targets": 27074,
+          "coarse": 22598,
+          "hits": 20563
+        },
+        "0-regional": {
+          "targets": 6959,
+          "coarse": 5579,
+          "hits": 5351
+        },
+        "0-worldwide": {
+          "targets": 6927,
+          "coarse": 5515,
+          "hits": 5271
+        },
+        "1-exclusive": {
+          "targets": 23698,
+          "coarse": 20054,
+          "hits": 18039
+        },
+        "1-regional": {
+          "targets": 8154,
+          "coarse": 6456,
+          "hits": 6176
+        },
+        "1-worldwide": {
+          "targets": 9108,
+          "coarse": 7195,
+          "hits": 6924
+        },
+        "2-exclusive": {
+          "targets": 20746,
+          "coarse": 17960,
+          "hits": 16145
+        },
+        "2-regional": {
+          "targets": 8679,
+          "coarse": 6893,
+          "hits": 6567
+        },
+        "2-worldwide": {
+          "targets": 11535,
+          "coarse": 9156,
+          "hits": 8719
+        }
+      },
+      "AB": {
+        "0-exclusive": {
+          "targets": 27074,
+          "coarse": 22598,
+          "hits": 21131
+        },
+        "0-regional": {
+          "targets": 6959,
+          "coarse": 5579,
+          "hits": 5225
+        },
+        "0-worldwide": {
+          "targets": 6927,
+          "coarse": 5515,
+          "hits": 5175
+        },
+        "1-exclusive": {
+          "targets": 23698,
+          "coarse": 20054,
+          "hits": 18592
+        },
+        "1-regional": {
+          "targets": 8154,
+          "coarse": 6456,
+          "hits": 5983
+        },
+        "1-worldwide": {
+          "targets": 9108,
+          "coarse": 7195,
+          "hits": 6693
+        },
+        "2-exclusive": {
+          "targets": 20746,
+          "coarse": 17960,
+          "hits": 16687
+        },
+        "2-regional": {
+          "targets": 8679,
+          "coarse": 6893,
+          "hits": 6383
+        },
+        "2-worldwide": {
+          "targets": 11535,
+          "coarse": 9156,
+          "hits": 8538
+        }
+      },
+      "BA": {
+        "0-exclusive": {
+          "targets": 27074,
+          "coarse": 23175,
+          "hits": 21635
+        },
+        "0-regional": {
+          "targets": 6959,
+          "coarse": 5618,
+          "hits": 5125
+        },
+        "0-worldwide": {
+          "targets": 6927,
+          "coarse": 5473,
+          "hits": 4925
+        },
+        "1-exclusive": {
+          "targets": 23698,
+          "coarse": 20311,
+          "hits": 18905
+        },
+        "1-regional": {
+          "targets": 8154,
+          "coarse": 6597,
+          "hits": 5982
+        },
+        "1-worldwide": {
+          "targets": 9108,
+          "coarse": 7221,
+          "hits": 6478
+        },
+        "2-exclusive": {
+          "targets": 20746,
+          "coarse": 18076,
+          "hits": 16910
+        },
+        "2-regional": {
+          "targets": 8679,
+          "coarse": 7161,
+          "hits": 6517
+        },
+        "2-worldwide": {
+          "targets": 11535,
+          "coarse": 9427,
+          "hits": 8433
+        }
+      },
+      "BB": {
+        "0-exclusive": {
+          "targets": 27074,
+          "coarse": 23175,
+          "hits": 20502
+        },
+        "0-regional": {
+          "targets": 6959,
+          "coarse": 5618,
+          "hits": 5184
+        },
+        "0-worldwide": {
+          "targets": 6927,
+          "coarse": 5473,
+          "hits": 5123
+        },
+        "1-exclusive": {
+          "targets": 23698,
+          "coarse": 20311,
+          "hits": 17800
+        },
+        "1-regional": {
+          "targets": 8154,
+          "coarse": 6597,
+          "hits": 5979
+        },
+        "1-worldwide": {
+          "targets": 9108,
+          "coarse": 7221,
+          "hits": 6691
+        },
+        "2-exclusive": {
+          "targets": 20746,
+          "coarse": 18076,
+          "hits": 15715
+        },
+        "2-regional": {
+          "targets": 8679,
+          "coarse": 7161,
+          "hits": 6422
+        },
+        "2-worldwide": {
+          "targets": 11535,
+          "coarse": 9427,
+          "hits": 8629
+        }
+      }
+    },
+    "9073": {
+      "AA": {
+        "0-exclusive": {
+          "targets": 26933,
+          "coarse": 22511,
+          "hits": 20409
+        },
+        "0-regional": {
+          "targets": 7074,
+          "coarse": 5656,
+          "hits": 5434
+        },
+        "0-worldwide": {
+          "targets": 6953,
+          "coarse": 5543,
+          "hits": 5320
+        },
+        "1-exclusive": {
+          "targets": 23740,
+          "coarse": 20069,
+          "hits": 17971
+        },
+        "1-regional": {
+          "targets": 8125,
+          "coarse": 6472,
+          "hits": 6158
+        },
+        "1-worldwide": {
+          "targets": 9095,
+          "coarse": 7181,
+          "hits": 6911
+        },
+        "2-exclusive": {
+          "targets": 20741,
+          "coarse": 17944,
+          "hits": 16131
+        },
+        "2-regional": {
+          "targets": 8686,
+          "coarse": 7000,
+          "hits": 6653
+        },
+        "2-worldwide": {
+          "targets": 11533,
+          "coarse": 9148,
+          "hits": 8705
+        }
+      },
+      "AB": {
+        "0-exclusive": {
+          "targets": 26933,
+          "coarse": 22511,
+          "hits": 20988
+        },
+        "0-regional": {
+          "targets": 7074,
+          "coarse": 5656,
+          "hits": 5278
+        },
+        "0-worldwide": {
+          "targets": 6953,
+          "coarse": 5543,
+          "hits": 5228
+        },
+        "1-exclusive": {
+          "targets": 23740,
+          "coarse": 20069,
+          "hits": 18637
+        },
+        "1-regional": {
+          "targets": 8125,
+          "coarse": 6472,
+          "hits": 6005
+        },
+        "1-worldwide": {
+          "targets": 9095,
+          "coarse": 7181,
+          "hits": 6708
+        },
+        "2-exclusive": {
+          "targets": 20741,
+          "coarse": 17944,
+          "hits": 16709
+        },
+        "2-regional": {
+          "targets": 8686,
+          "coarse": 7000,
+          "hits": 6462
+        },
+        "2-worldwide": {
+          "targets": 11533,
+          "coarse": 9148,
+          "hits": 8562
+        }
+      },
+      "BA": {
+        "0-exclusive": {
+          "targets": 26933,
+          "coarse": 23083,
+          "hits": 21510
+        },
+        "0-regional": {
+          "targets": 7074,
+          "coarse": 5705,
+          "hits": 5242
+        },
+        "0-worldwide": {
+          "targets": 6953,
+          "coarse": 5571,
+          "hits": 5052
+        },
+        "1-exclusive": {
+          "targets": 23740,
+          "coarse": 20316,
+          "hits": 18915
+        },
+        "1-regional": {
+          "targets": 8125,
+          "coarse": 6568,
+          "hits": 5979
+        },
+        "1-worldwide": {
+          "targets": 9095,
+          "coarse": 7307,
+          "hits": 6581
+        },
+        "2-exclusive": {
+          "targets": 20741,
+          "coarse": 18089,
+          "hits": 16853
+        },
+        "2-regional": {
+          "targets": 8686,
+          "coarse": 7202,
+          "hits": 6602
+        },
+        "2-worldwide": {
+          "targets": 11533,
+          "coarse": 9366,
+          "hits": 8301
+        }
+      },
+      "BB": {
+        "0-exclusive": {
+          "targets": 26933,
+          "coarse": 23083,
+          "hits": 20260
+        },
+        "0-regional": {
+          "targets": 7074,
+          "coarse": 5705,
+          "hits": 5210
+        },
+        "0-worldwide": {
+          "targets": 6953,
+          "coarse": 5571,
+          "hits": 5224
+        },
+        "1-exclusive": {
+          "targets": 23740,
+          "coarse": 20316,
+          "hits": 17761
+        },
+        "1-regional": {
+          "targets": 8125,
+          "coarse": 6568,
+          "hits": 5979
+        },
+        "1-worldwide": {
+          "targets": 9095,
+          "coarse": 7307,
+          "hits": 6758
+        },
+        "2-exclusive": {
+          "targets": 20741,
+          "coarse": 18089,
+          "hits": 15756
+        },
+        "2-regional": {
+          "targets": 8686,
+          "coarse": 7202,
+          "hits": 6490
+        },
+        "2-worldwide": {
+          "targets": 11533,
+          "coarse": 9366,
+          "hits": 8597
+        }
+      }
+    },
+    "9074": {
+      "AA": {
+        "0-exclusive": {
+          "targets": 27019,
+          "coarse": 22584,
+          "hits": 20600
+        },
+        "0-regional": {
+          "targets": 6955,
+          "coarse": 5550,
+          "hits": 5304
+        },
+        "0-worldwide": {
+          "targets": 6986,
+          "coarse": 5510,
+          "hits": 5271
+        },
+        "1-exclusive": {
+          "targets": 23828,
+          "coarse": 20172,
+          "hits": 18184
+        },
+        "1-regional": {
+          "targets": 8196,
+          "coarse": 6527,
+          "hits": 6234
+        },
+        "1-worldwide": {
+          "targets": 8936,
+          "coarse": 7043,
+          "hits": 6744
+        },
+        "2-exclusive": {
+          "targets": 20824,
+          "coarse": 18057,
+          "hits": 16249
+        },
+        "2-regional": {
+          "targets": 8622,
+          "coarse": 6870,
+          "hits": 6542
+        },
+        "2-worldwide": {
+          "targets": 11514,
+          "coarse": 9116,
+          "hits": 8677
+        }
+      },
+      "AB": {
+        "0-exclusive": {
+          "targets": 27019,
+          "coarse": 22584,
+          "hits": 21049
+        },
+        "0-regional": {
+          "targets": 6955,
+          "coarse": 5550,
+          "hits": 5173
+        },
+        "0-worldwide": {
+          "targets": 6986,
+          "coarse": 5510,
+          "hits": 5162
+        },
+        "1-exclusive": {
+          "targets": 23828,
+          "coarse": 20172,
+          "hits": 18733
+        },
+        "1-regional": {
+          "targets": 8196,
+          "coarse": 6527,
+          "hits": 6067
+        },
+        "1-worldwide": {
+          "targets": 8936,
+          "coarse": 7043,
+          "hits": 6607
+        },
+        "2-exclusive": {
+          "targets": 20824,
+          "coarse": 18057,
+          "hits": 16809
+        },
+        "2-regional": {
+          "targets": 8622,
+          "coarse": 6870,
+          "hits": 6323
+        },
+        "2-worldwide": {
+          "targets": 11514,
+          "coarse": 9116,
+          "hits": 8526
+        }
+      },
+      "BA": {
+        "0-exclusive": {
+          "targets": 27019,
+          "coarse": 23112,
+          "hits": 21622
+        },
+        "0-regional": {
+          "targets": 6955,
+          "coarse": 5608,
+          "hits": 5092
+        },
+        "0-worldwide": {
+          "targets": 6986,
+          "coarse": 5497,
+          "hits": 4912
+        },
+        "1-exclusive": {
+          "targets": 23828,
+          "coarse": 20534,
+          "hits": 19116
+        },
+        "1-regional": {
+          "targets": 8196,
+          "coarse": 6663,
+          "hits": 6100
+        },
+        "1-worldwide": {
+          "targets": 8936,
+          "coarse": 7177,
+          "hits": 6474
+        },
+        "2-exclusive": {
+          "targets": 20824,
+          "coarse": 18261,
+          "hits": 17092
+        },
+        "2-regional": {
+          "targets": 8622,
+          "coarse": 7150,
+          "hits": 6508
+        },
+        "2-worldwide": {
+          "targets": 11514,
+          "coarse": 9386,
+          "hits": 8372
+        }
+      },
+      "BB": {
+        "0-exclusive": {
+          "targets": 27019,
+          "coarse": 23112,
+          "hits": 20285
+        },
+        "0-regional": {
+          "targets": 6955,
+          "coarse": 5608,
+          "hits": 5139
+        },
+        "0-worldwide": {
+          "targets": 6986,
+          "coarse": 5497,
+          "hits": 5142
+        },
+        "1-exclusive": {
+          "targets": 23828,
+          "coarse": 20534,
+          "hits": 18003
+        },
+        "1-regional": {
+          "targets": 8196,
+          "coarse": 6663,
+          "hits": 6099
+        },
+        "1-worldwide": {
+          "targets": 8936,
+          "coarse": 7177,
+          "hits": 6655
+        },
+        "2-exclusive": {
+          "targets": 20824,
+          "coarse": 18261,
+          "hits": 15962
+        },
+        "2-regional": {
+          "targets": 8622,
+          "coarse": 7150,
+          "hits": 6395
+        },
+        "2-worldwide": {
+          "targets": 11514,
+          "coarse": 9386,
+          "hits": 8635
+        }
+      }
+    },
+    "9075": {
+      "AA": {
+        "0-exclusive": {
+          "targets": 26959,
+          "coarse": 22541,
+          "hits": 20510
+        },
+        "0-regional": {
+          "targets": 6971,
+          "coarse": 5570,
+          "hits": 5319
+        },
+        "0-worldwide": {
+          "targets": 7030,
+          "coarse": 5559,
+          "hits": 5331
+        },
+        "1-exclusive": {
+          "targets": 23788,
+          "coarse": 20158,
+          "hits": 18138
+        },
+        "1-regional": {
+          "targets": 8152,
+          "coarse": 6486,
+          "hits": 6210
+        },
+        "1-worldwide": {
+          "targets": 9020,
+          "coarse": 7188,
+          "hits": 6908
+        },
+        "2-exclusive": {
+          "targets": 20790,
+          "coarse": 18032,
+          "hits": 16261
+        },
+        "2-regional": {
+          "targets": 8623,
+          "coarse": 6884,
+          "hits": 6568
+        },
+        "2-worldwide": {
+          "targets": 11547,
+          "coarse": 9116,
+          "hits": 8671
+        }
+      },
+      "AB": {
+        "0-exclusive": {
+          "targets": 26959,
+          "coarse": 22541,
+          "hits": 21029
+        },
+        "0-regional": {
+          "targets": 6971,
+          "coarse": 5570,
+          "hits": 5186
+        },
+        "0-worldwide": {
+          "targets": 7030,
+          "coarse": 5559,
+          "hits": 5221
+        },
+        "1-exclusive": {
+          "targets": 23788,
+          "coarse": 20158,
+          "hits": 18784
+        },
+        "1-regional": {
+          "targets": 8152,
+          "coarse": 6486,
+          "hits": 6020
+        },
+        "1-worldwide": {
+          "targets": 9020,
+          "coarse": 7188,
+          "hits": 6694
+        },
+        "2-exclusive": {
+          "targets": 20790,
+          "coarse": 18032,
+          "hits": 16749
+        },
+        "2-regional": {
+          "targets": 8623,
+          "coarse": 6884,
+          "hits": 6361
+        },
+        "2-worldwide": {
+          "targets": 11547,
+          "coarse": 9116,
+          "hits": 8507
+        }
+      },
+      "BA": {
+        "0-exclusive": {
+          "targets": 26959,
+          "coarse": 23140,
+          "hits": 21607
+        },
+        "0-regional": {
+          "targets": 6971,
+          "coarse": 5655,
+          "hits": 5189
+        },
+        "0-worldwide": {
+          "targets": 7030,
+          "coarse": 5598,
+          "hits": 5045
+        },
+        "1-exclusive": {
+          "targets": 23788,
+          "coarse": 20513,
+          "hits": 19089
+        },
+        "1-regional": {
+          "targets": 8152,
+          "coarse": 6576,
+          "hits": 6029
+        },
+        "1-worldwide": {
+          "targets": 9020,
+          "coarse": 7178,
+          "hits": 6441
+        },
+        "2-exclusive": {
+          "targets": 20790,
+          "coarse": 18160,
+          "hits": 16977
+        },
+        "2-regional": {
+          "targets": 8623,
+          "coarse": 7072,
+          "hits": 6476
+        },
+        "2-worldwide": {
+          "targets": 11547,
+          "coarse": 9437,
+          "hits": 8383
+        }
+      },
+      "BB": {
+        "0-exclusive": {
+          "targets": 26959,
+          "coarse": 23140,
+          "hits": 20356
+        },
+        "0-regional": {
+          "targets": 6971,
+          "coarse": 5655,
+          "hits": 5193
+        },
+        "0-worldwide": {
+          "targets": 7030,
+          "coarse": 5598,
+          "hits": 5244
+        },
+        "1-exclusive": {
+          "targets": 23788,
+          "coarse": 20513,
+          "hits": 17937
+        },
+        "1-regional": {
+          "targets": 8152,
+          "coarse": 6576,
+          "hits": 6008
+        },
+        "1-worldwide": {
+          "targets": 9020,
+          "coarse": 7178,
+          "hits": 6649
+        },
+        "2-exclusive": {
+          "targets": 20790,
+          "coarse": 18160,
+          "hits": 15814
+        },
+        "2-regional": {
+          "targets": 8623,
+          "coarse": 7072,
+          "hits": 6368
+        },
+        "2-worldwide": {
+          "targets": 11547,
+          "coarse": 9437,
+          "hits": 8650
+        }
+      }
+    }
+  }
+}
