@@ -1,0 +1,474 @@
+{
+  "seeds": [
+    9071,
+    9072,
+    9073,
+    9074,
+    9075
+  ],
+  "planned_indices": 6,
+  "encoders": {
+    "sol-1": {
+      "sha256": "ee4d5acc59c1e4a4ce297e79d9a7b3ec7c2ca82d13b99db0fb37d8ac4f31ca49",
+      "groups": {
+        "0-exclusive": {
+          "requests": 20480,
+          "targets": 135144,
+          "hits": 102554,
+          "target_squares": 937876,
+          "hit_squares": 565720,
+          "products": 711525
+        },
+        "0-regional": {
+          "requests": 20480,
+          "targets": 34850,
+          "hits": 26699,
+          "target_squares": 88786,
+          "hit_squares": 58539,
+          "products": 68116
+        },
+        "0-worldwide": {
+          "requests": 20480,
+          "targets": 34806,
+          "hits": 26461,
+          "target_squares": 88328,
+          "hit_squares": 57427,
+          "products": 67088
+        },
+        "1-exclusive": {
+          "requests": 20480,
+          "targets": 118964,
+          "hits": 90575,
+          "target_squares": 740518,
+          "hit_squares": 452033,
+          "products": 563742
+        },
+        "1-regional": {
+          "requests": 20480,
+          "targets": 40787,
+          "hits": 30979,
+          "target_squares": 113857,
+          "hit_squares": 73325,
+          "products": 86465
+        },
+        "1-worldwide": {
+          "requests": 20480,
+          "targets": 45049,
+          "hits": 34209,
+          "target_squares": 134085,
+          "hit_squares": 85869,
+          "products": 101828
+        },
+        "2-exclusive": {
+          "requests": 20480,
+          "targets": 104048,
+          "hits": 81167,
+          "target_squares": 578546,
+          "hit_squares": 370941,
+          "products": 451458
+        },
+        "2-regional": {
+          "requests": 20480,
+          "targets": 43277,
+          "hits": 32994,
+          "target_squares": 125159,
+          "hit_squares": 80840,
+          "products": 95411
+        },
+        "2-worldwide": {
+          "requests": 20480,
+          "targets": 57475,
+          "hits": 43392,
+          "target_squares": 201709,
+          "hit_squares": 126008,
+          "products": 152300
+        }
+      }
+    },
+    "sol-2": {
+      "sha256": "c9611fc4cab7216d850956c0874d31e51e01f9b147da3ef72fdb2d361580f033",
+      "groups": {
+        "0-exclusive": {
+          "requests": 20480,
+          "targets": 135144,
+          "hits": 97236,
+          "target_squares": 937876,
+          "hit_squares": 513766,
+          "products": 674741
+        },
+        "0-regional": {
+          "requests": 20480,
+          "targets": 34850,
+          "hits": 25021,
+          "target_squares": 88786,
+          "hit_squares": 52899,
+          "products": 63704
+        },
+        "0-worldwide": {
+          "requests": 20480,
+          "targets": 34806,
+          "hits": 25340,
+          "target_squares": 88328,
+          "hit_squares": 53878,
+          "products": 64282
+        },
+        "1-exclusive": {
+          "requests": 20480,
+          "targets": 118964,
+          "hits": 87260,
+          "target_squares": 740518,
+          "hit_squares": 423762,
+          "products": 543537
+        },
+        "1-regional": {
+          "requests": 20480,
+          "targets": 40787,
+          "hits": 29756,
+          "target_squares": 113857,
+          "hit_squares": 69022,
+          "products": 83274
+        },
+        "1-worldwide": {
+          "requests": 20480,
+          "targets": 45049,
+          "hits": 32995,
+          "target_squares": 134085,
+          "hit_squares": 80985,
+          "products": 98153
+        },
+        "2-exclusive": {
+          "requests": 20480,
+          "targets": 104048,
+          "hits": 76822,
+          "target_squares": 578546,
+          "hit_squares": 336818,
+          "products": 427210
+        },
+        "2-regional": {
+          "requests": 20480,
+          "targets": 43277,
+          "hits": 32491,
+          "target_squares": 125159,
+          "hit_squares": 78211,
+          "products": 93727
+        },
+        "2-worldwide": {
+          "requests": 20480,
+          "targets": 57475,
+          "hits": 42162,
+          "target_squares": 201709,
+          "hit_squares": 120030,
+          "products": 148035
+        }
+      }
+    },
+    "sol-3": {
+      "sha256": "aad8170da3ca6acaf45a4b71149470f3434b93d437b67871053bb27f509924c7",
+      "groups": {
+        "0-exclusive": {
+          "requests": 20480,
+          "targets": 135144,
+          "hits": 102549,
+          "target_squares": 937876,
+          "hit_squares": 565801,
+          "products": 711631
+        },
+        "0-regional": {
+          "requests": 20480,
+          "targets": 34850,
+          "hits": 26536,
+          "target_squares": 88786,
+          "hit_squares": 57818,
+          "products": 67550
+        },
+        "0-worldwide": {
+          "requests": 20480,
+          "targets": 34806,
+          "hits": 26730,
+          "target_squares": 88328,
+          "hit_squares": 58468,
+          "products": 67880
+        },
+        "1-exclusive": {
+          "requests": 20480,
+          "targets": 118964,
+          "hits": 94401,
+          "target_squares": 740518,
+          "hit_squares": 486667,
+          "products": 587559
+        },
+        "1-regional": {
+          "requests": 20480,
+          "targets": 40787,
+          "hits": 31277,
+          "target_squares": 113857,
+          "hit_squares": 74377,
+          "products": 87195
+        },
+        "1-worldwide": {
+          "requests": 20480,
+          "targets": 45049,
+          "hits": 34129,
+          "target_squares": 134085,
+          "hit_squares": 85643,
+          "products": 101693
+        },
+        "2-exclusive": {
+          "requests": 20480,
+          "targets": 104048,
+          "hits": 84728,
+          "target_squares": 578546,
+          "hit_squares": 399936,
+          "products": 471072
+        },
+        "2-regional": {
+          "requests": 20480,
+          "targets": 43277,
+          "hits": 33297,
+          "target_squares": 125159,
+          "hit_squares": 81853,
+          "products": 96221
+        },
+        "2-worldwide": {
+          "requests": 20480,
+          "targets": 57475,
+          "hits": 44153,
+          "target_squares": 201709,
+          "hit_squares": 130111,
+          "products": 155207
+        }
+      }
+    },
+    "terra-1": {
+      "sha256": "94559fa8936b155f2185bd8891630dad51b6ea9eeeb31758182fc538d1b224eb",
+      "groups": {
+        "0-exclusive": {
+          "requests": 20480,
+          "targets": 135144,
+          "hits": 101820,
+          "target_squares": 937876,
+          "hit_squares": 558656,
+          "products": 706368
+        },
+        "0-regional": {
+          "requests": 20480,
+          "targets": 34850,
+          "hits": 25796,
+          "target_squares": 88786,
+          "hit_squares": 55388,
+          "products": 65737
+        },
+        "0-worldwide": {
+          "requests": 20480,
+          "targets": 34806,
+          "hits": 25857,
+          "target_squares": 88328,
+          "hit_squares": 55645,
+          "products": 65689
+        },
+        "1-exclusive": {
+          "requests": 20480,
+          "targets": 118964,
+          "hits": 89513,
+          "target_squares": 740518,
+          "hit_squares": 443063,
+          "products": 557496
+        },
+        "1-regional": {
+          "requests": 20480,
+          "targets": 40787,
+          "hits": 30093,
+          "target_squares": 113857,
+          "hit_squares": 69859,
+          "products": 83877
+        },
+        "1-worldwide": {
+          "requests": 20480,
+          "targets": 45049,
+          "hits": 33448,
+          "target_squares": 134085,
+          "hit_squares": 82586,
+          "products": 99447
+        },
+        "2-exclusive": {
+          "requests": 20480,
+          "targets": 104048,
+          "hits": 79234,
+          "target_squares": 578546,
+          "hit_squares": 354782,
+          "products": 440438
+        },
+        "2-regional": {
+          "requests": 20480,
+          "targets": 43277,
+          "hits": 32073,
+          "target_squares": 125159,
+          "hit_squares": 77095,
+          "products": 92835
+        },
+        "2-worldwide": {
+          "requests": 20480,
+          "targets": 57475,
+          "hits": 42999,
+          "target_squares": 201709,
+          "hit_squares": 124207,
+          "products": 150934
+        }
+      }
+    },
+    "terra-2": {
+      "sha256": "190b4913b0fd50c1605d598c4e7650d9f7639b21dd7f66fb2d00896ed384d697",
+      "groups": {
+        "0-exclusive": {
+          "requests": 20480,
+          "targets": 135144,
+          "hits": 101739,
+          "target_squares": 937876,
+          "hit_squares": 558377,
+          "products": 706078
+        },
+        "0-regional": {
+          "requests": 20480,
+          "targets": 34850,
+          "hits": 25953,
+          "target_squares": 88786,
+          "hit_squares": 56069,
+          "products": 66197
+        },
+        "0-worldwide": {
+          "requests": 20480,
+          "targets": 34806,
+          "hits": 26154,
+          "target_squares": 88328,
+          "hit_squares": 56528,
+          "products": 66441
+        },
+        "1-exclusive": {
+          "requests": 20480,
+          "targets": 118964,
+          "hits": 88434,
+          "target_squares": 740518,
+          "hit_squares": 433752,
+          "products": 550953
+        },
+        "1-regional": {
+          "requests": 20480,
+          "targets": 40787,
+          "hits": 30688,
+          "target_squares": 113857,
+          "hit_squares": 72040,
+          "products": 85598
+        },
+        "1-worldwide": {
+          "requests": 20480,
+          "targets": 45049,
+          "hits": 33597,
+          "target_squares": 134085,
+          "hit_squares": 83519,
+          "products": 99972
+        },
+        "2-exclusive": {
+          "requests": 20480,
+          "targets": 104048,
+          "hits": 79913,
+          "target_squares": 578546,
+          "hit_squares": 360883,
+          "products": 444414
+        },
+        "2-regional": {
+          "requests": 20480,
+          "targets": 43277,
+          "hits": 32737,
+          "target_squares": 125159,
+          "hit_squares": 79781,
+          "products": 94641
+        },
+        "2-worldwide": {
+          "requests": 20480,
+          "targets": 57475,
+          "hits": 42836,
+          "target_squares": 201709,
+          "hit_squares": 123004,
+          "products": 150108
+        }
+      }
+    },
+    "terra-3": {
+      "sha256": "6b316ba5b1120c128ec9b5fa97493d2866d31fbbd106695a89404665a6d135a8",
+      "groups": {
+        "0-exclusive": {
+          "requests": 20480,
+          "targets": 135144,
+          "hits": 99616,
+          "target_squares": 937876,
+          "hit_squares": 537256,
+          "products": 691180
+        },
+        "0-regional": {
+          "requests": 20480,
+          "targets": 34850,
+          "hits": 25603,
+          "target_squares": 88786,
+          "hit_squares": 54769,
+          "products": 65254
+        },
+        "0-worldwide": {
+          "requests": 20480,
+          "targets": 34806,
+          "hits": 25912,
+          "target_squares": 88328,
+          "hit_squares": 55780,
+          "products": 65771
+        },
+        "1-exclusive": {
+          "requests": 20480,
+          "targets": 118964,
+          "hits": 88377,
+          "target_squares": 740518,
+          "hit_squares": 432883,
+          "products": 550253
+        },
+        "1-regional": {
+          "requests": 20480,
+          "targets": 40787,
+          "hits": 29919,
+          "target_squares": 113857,
+          "hit_squares": 69499,
+          "products": 83529
+        },
+        "1-worldwide": {
+          "requests": 20480,
+          "targets": 45049,
+          "hits": 33294,
+          "target_squares": 134085,
+          "hit_squares": 82284,
+          "products": 99059
+        },
+        "2-exclusive": {
+          "requests": 20480,
+          "targets": 104048,
+          "hits": 77449,
+          "target_squares": 578546,
+          "hit_squares": 341121,
+          "products": 430629
+        },
+        "2-regional": {
+          "requests": 20480,
+          "targets": 43277,
+          "hits": 31631,
+          "target_squares": 125159,
+          "hit_squares": 75627,
+          "products": 91441
+        },
+        "2-worldwide": {
+          "requests": 20480,
+          "targets": 57475,
+          "hits": 42290,
+          "target_squares": 201709,
+          "hit_squares": 121058,
+          "products": 148455
+        }
+      }
+    }
+  }
+}
